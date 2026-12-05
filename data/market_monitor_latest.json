@@ -1,9 +1,9 @@
 {
-  "message": "뉴스/시황 브리핑 2026-12-05T12:21+00:00\nMarket posture: risk_off | 신규 매수는 GATE 통과 종목만 소액 검토\n미국장 체크: caution | 미국장 부담이 일부 있어 고점 추격보다 확인 매매\nGATE candidates: 0\nSELL review: 11\nCatalyst watch: 1\nUS signals: risk 미국 10년금리 상승 / support 미국 반도체 강세, 한국 ETF 강세\nUS tape: SPY -0.03% / QQQ 0.53% / SOXX 2.63% / EWY 8.99% / ^VIX -1.32% / KRW=X -0.66% / CL=F 0.91%\nSELL_REVIEW:\n- 000660 SK hynix score 2 SELL 1 news 3\n- 005930 Samsung Electronics score 2 SELL 1 news 3\n- 005380 Hyundai Motor score 1 SELL 1 news 3\n- 068270 Celltrion score 1 SELL 1 news 3\n- 012450 Hanwha Aerospace score -3 SELL 1 news 0\n- 034020 Doosan Enerbility score -3 SELL 1 news 0\nCATALYST_WATCH:\n- 000270 Kia score 4 news 3 yt 0\nHeadlines:\n- [국내 시장] 최근 외국인 연속 순매수 저는 큰 의미 부여하지 않습니다 - 연합인포맥스\n- [국내 시장] 돌아온 외국인, 하루 만에 ‘팔자’…‘반짝 매수’ 공식 재연되나 - 서울경제TV\n- [국내 시장] 외국인 거래 둔화, 외국인 순매수 유입은 IDR 10.75 billion에 그쳐 - IDNFinancials\n- [국내 시장] 베트남주식 VN지수 9.81포인트 상승…외국인 순매수 전환 - 씬짜오베트남\n- [국내 시장] 외국인 7.9조 유입…반도체 랠리 지속될까 - 엠에스투데이\n뉴스/시황 알림입니다. 매수/매도 신호는 별도 Paper 신호를 따릅니다.",
+  "message": "뉴스/시황 브리핑 2026-12-05T20:45+00:00\nMarket posture: caution | 미국장 부담이 있어 신규 매수 기준을 높이고 추격매수 금지\n미국장 체크: caution | 미국장 부담이 일부 있어 고점 추격보다 확인 매매\nGATE candidates: 0\nSELL review: 11\nCatalyst watch: 1\nUS signals: risk 미국 10년금리 상승 / support 미국 반도체 강세, 한국 ETF 강세\nUS tape: SPY -0.03% / QQQ 0.53% / SOXX 2.63% / EWY 8.99% / ^VIX -1.32% / KRW=X -0.66% / CL=F 0.91%\nSELL_REVIEW:\n- 000660 SK hynix score 1 SELL 1 news 3\n- 005930 Samsung Electronics score 1 SELL 1 news 3\n- 005380 Hyundai Motor score 0 SELL 1 news 3\n- 068270 Celltrion score 0 SELL 1 news 3\n- 012450 Hanwha Aerospace score -3 SELL 1 news 0\n- 034020 Doosan Enerbility score -3 SELL 1 news 0\nCATALYST_WATCH:\n- 000270 Kia score 3 news 3 yt 0\nHeadlines:\n- [국내 시장] 최근 외국인 연속 순매수 저는 큰 의미 부여하지 않습니다 - 연합인포맥스\n- [국내 시장] 돌아온 외국인, 하루 만에 ‘팔자’…‘반짝 매수’ 공식 재연되나 - 서울경제TV\n- [국내 시장] 삼성전자·SK하이닉스에만 82조원 넘게 쏠렸다…개미들이 주목해야 할 ‘1월의 변수’ - 데일리25\n- [국내 시장] 외국인 거래 둔화, 외국인 순매수 유입은 IDR 10.75 billion에 그쳐 - IDNFinancials\n- [국내 시장] 베트남주식 VN지수 9.81포인트 상승…외국인 순매수 전환 - 씬짜오베트남\n뉴스/시황 알림입니다. 매수/매도 신호는 별도 Paper 신호를 따릅니다.",
   "briefing": {
-    "generated_at": "2026-12-05T12:21+00:00",
+    "generated_at": "2026-12-05T20:45+00:00",
     "news": {
-      "generated_at": "2026-12-05T12:21+00:00",
+      "generated_at": "2026-12-05T20:45+00:00",
       "articles": [
         {
           "category": "국내 시장",
@@ -20,6 +20,15 @@
           "source": "서울경제TV",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5vLXA1NTNxZmZfcDQ3ekdScFJkWXktM0daQ2FBT21zWE83SFF3NU15ajQ0Mk1VZVlRU2YzRW91Z05GSk80X0pWSTN4Zk5xZ3dvb1lHZGJmZkJWNTlTbW9vNXZvUWY?oc=5",
           "published_at": "2026-12-04T23:00+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "국내 시장",
+          "title": "삼성전자·SK하이닉스에만 82조원 넘게 쏠렸다…개미들이 주목해야 할 ‘1월의 변수’ - 데일리25",
+          "source": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeWVURC1iNWFYQXpWNDRyMFRTSXFRdm8wQWl4eDk2Zlg4YmFsYzl2QU5hUFJsdGx4WnVZcTV0MkpWejVMZDNkYlkwYU02cVFXLXVpakxqRnlTTlRXVmh0QjlsbmZ0d1FjcUdNNw?oc=5",
+          "published_at": "2026-12-05T15:30+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -42,11 +51,38 @@
           "kind": "news"
         },
         {
-          "category": "국내 시장",
-          "title": "외국인 7.9조 유입…반도체 랠리 지속될까 - 엠에스투데이",
-          "source": "엠에스투데이",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02OW50SGZTX3lFa2MzVEsyWldHa01CclJLSTdpS3FfZUY0MWJvR2syWVVVcXMzNVlPSWljVkluLUVvaGd4djRyaXlZR0tMVWppeVVMbGw3OE40MklKM0lRVnlJUnhzR0I1R1h6eHpyVHHSAXBBVV95cUxNNjludEhmU195RWtjM1RLMlpXR2tNQnJSS0k3aUtxX2VGNDFib0drMllVVXFzMzVZT0lpY1ZJbi1Fb2hneHY0cml5WUdLTFVqaXlVTGxsNzhONDJJSjNJUVZ5SVJ4c0dCNUdYenh6clRx?oc=5",
-          "published_at": "2026-12-04T01:58+00:00",
+          "category": "미국 시장",
+          "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
+          "source": "조선일보",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+          "published_at": "2026-12-05T05:54+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "미국 시장",
+          "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 - 연합뉴스",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53ZUJxUHlCcExhazgtYUNFZDhWaUVvR3BmTlozWllYMldjdEtsSmY5MkFieEVzMGh0ZnB1WFM0TlUzT0h4d0l5T3Y0dWhEci16S3lPLXJMcVFiMm_SAWBBVV95cUxQRm9GTF9scjc0TGZNV3BFcElHSjRXbFQ4SGxRYTF0bXlrQzVYeTFCbXFEQnA3QmNucVRFLUZJN056Z1YtWnRqT1dIQVJTYWg2SWhYV2l6QXRMZS16Y2NMdWE?oc=5",
+          "published_at": "2026-12-05T16:34+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "미국 시장",
+          "title": "낮에도 미국 주식 사고판다…나스닥 하루 23시간 열기로 - 한겨레",
+          "source": "한겨레",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BNGxvOU4tanA2OHljNjk3VThFNktyRk42X3phZXJCdklLY3VuQk1IYkh5YzVyNHVXX3RCNFg3dEhXdlFXcjhIcFA2Y3NUVUVDUUdhaGxsSm9PRDQ3RWRZU054eXhpWHc?oc=5",
+          "published_at": "2026-12-05T13:00+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "미국 시장",
+          "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도 - 연합뉴스TV",
+          "source": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1RNEtmTlVnT3I3a2JhLU5xUE4tRjBzT3JhWE9td05LejQxRTBFRTJZR1RONUlUNUw4S25QczVMUEJ6M3p3TnVmeHJCTHlhdndrdHJVRkloY3p0akZPdEtOSUxveXh3MnM?oc=5",
+          "published_at": "2026-12-05T18:14+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -56,42 +92,6 @@
           "source": "MBC 뉴스",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9rQkhhQi0yQ000eVFHWTZmaWpDVDBjLTFQRkQtTWpieGQxTE9aYVRTRDJYdUhnbTRmN0ZUV3g5NUFUbHpEYk85T1FKV0RyVXhpVEpEVzJ5SEstaGZOZkExNGdqcVdLNjIzOVJteUN5blBMVVdXZFNJddIBeEFVX3lxTE5LeW94d1dMZmw4VGZUZUFoUURBVjhuY1dnR1pFLXJKdWdYTFVqLW91WXlmVTNLZWhnQ3RaeWJzR1Y3ODVRUTM0WmVCTktFM1Vhdk1DTS1JbmUtZldWWkQtd1BLc0M3RGVEekRLQUJfX2ttXzRhaWRVRw?oc=5",
           "published_at": "2026-12-05T11:10+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "미국 시장",
-          "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합 - 연합뉴스",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxeG1idzM1NUJJVkhTNXdIbURQR2JEM1U4UGllNmVnaGI2UjhoU0NzTm9BNjNlZ1RNazVrUVJmMnFIQ2hZbmRadmJ4bnRBc0phMjRoWVM4TWh2RjjSAWBBVV95cUxQeHFybGdncEhlVGZReUI1Z1lOcXVxQUpHU3d4SFhOdkpfU2praXF1eUs1TDFFQWdkWGxjM2p5cjJxNnh4U0JTMkRuVjdIc3RLbFF6TEVyUXhzODRQQjZjeFE?oc=5",
-          "published_at": "2026-12-05T02:16+00:00",
-          "sentiment": "negative",
-          "kind": "news"
-        },
-        {
-          "category": "미국 시장",
-          "title": "‘서학개미’ 한국 낮에도 미국 주식 거래한다…나스닥 23시간 열려 - 한겨레",
-          "source": "한겨레",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9BNGxvOU4tanA2OHljNjk3VThFNktyRk42X3phZXJCdklLY3VuQk1IYkh5YzVyNHVXX3RCNFg3dEhXdlFXcjhIcFA2Y3NUVUVDUUdhaGxsSm9PRDQ3RWRZU054eXhpWHc?oc=5",
-          "published_at": "2026-12-05T11:53+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "미국 시장",
-          "title": "[시황발자국] 12월 5일(토) 주말 해외 시황 : 엔비디아(-7.81%)·필반지수(-6.40%) 급락! '오픈AI 매출 둔화·회계 보고서 지연·고용 쇼크' 3중 악재 심층 분석 - 네이버 프리미엄콘텐츠",
-          "source": "네이버 프리미엄콘텐츠",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRTaHJuRFBQR3VfMURvLS1pd3JJVlRNamtwdkgtZEFqV0NOZVgyMzBTT3gzQ2NWMkhQcF9weXBXQzU3R1dDbzU3X0lyWWF6c1Zxbkk5SFBSb3FjNzhiUDN5UzBoUW5HZlluOWV6aHFvaXVESklyQVp2MnJ0WmZBMnhwTGxLSnN0?oc=5",
-          "published_at": "2026-12-05T05:47+00:00",
-          "sentiment": "negative",
-          "kind": "news"
-        },
-        {
-          "category": "미국 시장",
-          "title": "고점 대비 '30% 뚝' 엔비디아 1조 넘게 사들인 서학개미…청문회 후 변동성은 예측 불가 - 전자신문",
-          "source": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5SSVhIb1YtMmJhbm92eEVXNHVxLTJYWWRFUjhVNDZtQlY4MXdRYnd3eE45UmdmNHR2Qk1nY09KbHJkTEdrcnBya0hnZzAxdw?oc=5",
-          "published_at": "2026-12-05T09:23+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -108,18 +108,9 @@
           "category": "환율/금리",
           "title": "원·달러 환율, 장중 1314원대까지 하락… 2년2개월 만에 최저 - 여성신문",
           "source": "여성신문",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9hdnpDSUtpc3VJUW4zd0ZObzBld2swUGRubjdxWmdHZ2hkN1llT2xuNlI1NXJKenFHR2wyWFJpaXViVDdRWWpjU1lqMlU3R2xKai1KWEN0R0xXc3BVdUJGWlotQ1FDbEJ2djljXzNJRdIBc0FVX3lxTFBHWU81N3RndE5EVWF0ZEZFcTk5VnQwWWVHdDRWZFdZbE5TOTU1UWJLYlpwc3l4SlVPTDZlbHdYOWx6bDF3X29uZmNsNnBwSjRfOU9WMjRLYXFLZUtFSXc1S0tpbzBvNnQxZUpSYWxNbmhFT0k?oc=5",
-          "published_at": "2026-12-05T01:24+00:00",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBHWU81N3RndE5EVWF0ZEZFcTk5VnQwWWVHdDRWZFdZbE5TOTU1UWJLYlpwc3l4SlVPTDZlbHdYOWx6bDF3X29uZmNsNnBwSjRfOU9WMjRLYXFLZUtFSXc1S0tpbzBvNnQxZUpSYWxNbmhFT0nSAXNBVV95cUxQR1lPNTd0Z3RORFVhdGRGRXE5OVZ0MFllR3Q0VmRXWWxOUzk1NVFiS2JacHN5eEpVT0w2ZWx3WDlsemwxd19vbmZjbDZwcEo0XzlPVjI0S2FxS2VLRUl3NUtLaW8wbzZ0MWVKUmFsTW5oRU9J?oc=5",
+          "published_at": "2026-12-05T01:33+00:00",
           "sentiment": "negative",
-          "kind": "news"
-        },
-        {
-          "category": "환율/금리",
-          "title": "[다음주 환율전망] 강달러에도 원화 강세…반도체發 환율 하락 이어지나 - 굿모닝경제",
-          "source": "굿모닝경제",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVmdmbWFhX00wd1hCQlowRG5MRFhMOFRydVI5ZXZMSUtxVDViRUkwTkJBeTVuR1piRXJVTjVicGpCc1VuWXhaNEJrbmw4OWxtNmM0cTBUVWkwU1dCaHJGYVlic2hZYmt4eEJnRA?oc=5",
-          "published_at": "2026-12-04T22:00+00:00",
-          "sentiment": "neutral",
           "kind": "news"
         },
         {
@@ -128,6 +119,15 @@
           "source": "Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcXVXTlBmVTI1NnROdjhvVWdGZjUtVjRYQmVCQTVJalJwamttR3dneVRTaDVEQmd5MFMzXzlnVnBnY3JhZ1EzQWJYNFVzUlVGTGhvZkJpb2hXQU5UTXc1X3oxQy1IM29qcFpoVlp2RzkyNUluR0tVT1pLTUlGVHdCSDAzN2tod9IBmgFBVV95cUxQbklpZ3I2TWFDU1VFWWdjUkE4Z0NhUGktWkJKVnNuNDUyZ1NfOVptUWVPVmZaRE5KRWl0LXVRRTdSWVJBZE8tckpNTDlMUS1mUUhPVjRwTUE4dUpMaUE0RnkzbFlITDVKUl9xb1VlS2ZKcm01QW9wM21XUF9qTkptR0xwQVZVd3I0ckhnT0hsZWNkMXJ3YzlVSm53?oc=5",
           "published_at": "2026-12-04T06:34+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "환율/금리",
+          "title": "\"1300원대 환율은 인위적…지금은 돈 벌 때 아닌 '지킬 때'\" - 뉴시스",
+          "source": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE00a0l2SjlqZ0hlNjFiUFRSVGZVWnR1UWtmMVNST2xlOWx3WGs2UzFUYTc0OWZJSEpaSTMxVVJZV3UwOHNxdmJCeXczV3lkWDZBQ3UzaHQzTnBVcUlBeGI0R9IBeEFVX3lxTE5QR1drMW1vUUVIWG5mempaZVpSNXFRbGZNTGZrM0dVTDRCVE5ReW5Cbnl0S1N2ZkdGeTljVDB3OUk0cEY4RV8xYWgtOXhtcGVLbGRjWTJZYV9KMThCbWlSN0ZZN2M4ZExQV3lGb2FVT1lBYzMxX0pyMA?oc=5",
+          "published_at": "2026-12-05T13:12+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -142,46 +142,73 @@
         },
         {
           "category": "반도체",
-          "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\" - 이코노미스트",
-          "source": "이코노미스트",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5",
-          "published_at": "2026-12-05T07:45+00:00",
+          "title": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감 - 머니투데이",
+          "source": "머니투데이",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
+          "published_at": "2026-12-05T19:18+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "반도체",
-          "title": "\"60조 미국 낸드 공장 철회\"?…SK하이닉스 \"확정된 바 없어\" - JTBC",
-          "source": "JTBC",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jSzNjUm02QUJFVzNweTBJR2c5ZWpkMm1la3ZlZU9JUzNCalkxR3A2V3I0VzlITXBiSmVwQ2JkY1FVdDlqbEZfRW5rRVpHbG8tWjZYYw?oc=5",
-          "published_at": "2026-12-05T10:21+00:00",
+          "title": "삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ - 데일리25",
+          "source": "데일리25",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwMUFtekhPRS1UbC1lVEMtWGdfNVZZOGxIUkVQNi1jbEJkdjRzT2xTZWpGdXJBXzRGdFUxd3E5UEFwUXE3OWpIMmtIV3BWR1VkanIybzg3VjRjZm9XRkFuSGxNVmFWN0c2RHctWQ?oc=5",
+          "published_at": "2026-12-05T15:50+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "반도체",
-          "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획 - 연합뉴스 한민족센터",
-          "source": "연합뉴스 한민족센터",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
-          "published_at": "2026-12-05T07:12+00:00",
+          "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상 - AI타임스",
+          "source": "AI타임스",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
+          "published_at": "2026-12-05T09:05+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "반도체",
-          "title": "삼성전자, 물부족 인도서도 '최고등급'…DX 2030 물 환원 100% 목표 '가속' - 전자신문",
-          "source": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBGQm1ZRUJIeEtqRU5fTTdtUFdCc3NpZ1JCOXpoV3FBT2kzQ3Fza2RTYkhyd1BiQWRIb0lhNFotUzNhbU5Eb0dwQm12YkhJZw?oc=5",
-          "published_at": "2026-12-05T09:04+00:00",
-          "sentiment": "positive",
+          "title": "[다보스병원] 반도체클러스터 근로자 건강관리 지원 - 병원신문",
+          "source": "병원신문",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ualVvdHNvLTZ2WkY2UXNieE5tZVV5VHlXaXpOWDV5Vld0OFU1b0x5NzdNZkU5RlhodmxJVXFORG02WmljbFZwOE42OTdzTXE0QUlfWENNM0VNUWZkbXIwNEY5b0FsbmpOX1E?oc=5",
+          "published_at": "2026-12-05T20:07+00:00",
+          "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "반도체",
-          "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획 - 연합뉴스",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIUVdSelhJc2ZIZXhKamlzSjB0ZnNrTDVmeWRrZHp3a0FRRDVXemgzWTN4NHdTeHJMUVZpVUFtaVBpYXhhMFZmLTVQcjJENnFjRnQtd0w1bEtSdk1qYXR6edIBYEFVX3lxTFBIUVdSelhJc2ZIZXhKamlzSjB0ZnNrTDVmeWRrZHp3a0FRRDVXemgzWTN4NHdTeHJMUVZpVUFtaVBpYXhhMFZmLTVQcjJENnFjRnQtd0w1bEtSdk1qYXR6eQ?oc=5",
-          "published_at": "2026-12-05T07:12+00:00",
+          "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업 - 주간조선",
+          "source": "주간조선",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX2pRa0tzSENoXzgyOEsxRXVNT0JpZ0JBUHlMLXFDLVFQZU9CV1dLUXF3dHB1aXZfdXNuU0QxTUppbXBhOTNpWThlRlhhQ1VEVEpSMlduNzVoUWNPSlk5eXZqREhBSFN4ZDU4?oc=5",
+          "published_at": "2026-12-05T13:38+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "자동차/배터리",
+          "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수 - 글로벌이코노믹",
+          "source": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzVoODRYUzEwSWRZcWIxemkzYVR4cGZHdzF3QVp0WkhyaHdidGM5dW0xQ3JxOEhRSEVXTDkwM2k3VGNYZkNrVnNNWTJTT2psT2JLLU5KTlVNcVVXRXNFRUo4U3RnaEtDb3RZYWs3Skdsd25veWhSd1lQX1drQ25TTndZOG0?oc=5",
+          "published_at": "2026-12-05T18:50+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "자동차/배터리",
+          "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 더팩트",
+          "source": "더팩트",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Q1lVSmdObXg3eEJtZDM5WlgxWlBmMW41WHVNRHZqS0QwaFpnWnFNY3R5dlotVlVNMzhhR2habk9wR0tsTnRjQzB4aXR2TzJBZDU2NQ?oc=5",
+          "published_at": "2026-12-05T15:03+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "자동차/배터리",
+          "title": "[K전기차의 대반격①] 메이드인 차이나 '車해전술'…저가형부터 4억대까지 쏟아내 - 뉴시스",
+          "source": "뉴시스",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQzRHVVc5cWtvYXFCMmFFRXZraUJuZkU4ektES0JNVVEtVnBUVktzQlNWc0p5SldLZl8wUFNabHlhYmF6a0djWXBoS3h2d01URUxZVG1YMFFSRFBCOEZLNNIBeEFVX3lxTE5KLTNVQ01BTXhBYm9tV3Awd0x3ajZwVERKR0R0Q1B5cnJDb2dtbjZrN2ZuVV9Gd09xS240UHpKTTdoX2pWbHNQTlRsczltWmNuWkFVSzcwMkt3RndlcVZoeUlpVGFoNkhJRW4zMHctNmxFY3ZzLVdYSA?oc=5",
+          "published_at": "2026-12-05T20:00+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -196,46 +223,19 @@
         },
         {
           "category": "자동차/배터리",
-          "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의 위피’ 되나 - 주간경향",
-          "source": "주간경향",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVmp4WjhYSG9nQXFoYnhVamdQNVUxQ292TktvTzlWRVBsZnJ0MTQyRWhlbTc3R01lWjVZT2Q0UlBXWlJTa3FjWVdXVnA1NkRXdHBBbEhQUThSWWVqN3c?oc=5",
-          "published_at": "2026-12-05T08:17+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "자동차/배터리",
-          "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기 - 더구루",
-          "source": "더구루",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
-          "published_at": "2026-12-05T00:29+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "자동차/배터리",
-          "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방] - KBS 뉴스",
-          "source": "KBS 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00Nm82WjVDblc4alZNUjlHMGY5WmtMVHFvOU41S2ctTDN1R0pFYnA4ak5QYl9CMDJJeGMzWGZLQ1FGdklhMFRPaVRrZWRlQzlRd2dHcGQtdFRtNDQ?oc=5",
-          "published_at": "2026-12-05T00:21+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "자동차/배터리",
-          "title": "익산서 주차된 전기차 화재, 배터리 열폭주 추정 - 전북도민일보",
-          "source": "전북도민일보",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX2p6dllFUWZiS08xSDY2UjBmS0pWNy1xRWNkVnFyRXljX2kwanoyMDJjRnN4WXhGY09XR0NlSmFZaXBTT2dXYVlhczI5Y1I3SklUTnBVZHh4OGVBOWswYUg1TnJhZEVSa0Uw?oc=5",
-          "published_at": "2026-12-05T10:39+00:00",
+          "title": "[시장 전망] 글로벌 전기차 충전소 시장, 2031년 975억 달러 돌파 예상 - 투데이에너지",
+          "source": "투데이에너지",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXdHhVeWs3S3RxZkNTd0Q2LTJTNTFLMy14OEJYbWcwVnFTalZ4M08zelJsd2U4a1BFUXVwUURUTmtqMjMyd2F4RXRrOXRBdFk1ekJHS29jYjVjVU1nQi1vOFpaNldvcGp0Z3Zkbg?oc=5",
+          "published_at": "2026-12-05T20:25+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "바이오",
-          "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
-          "published_at": "2026-12-04T22:00+00:00",
+          "title": "인천경제청, K-바이오랩허브 멤버스데이 개최…멤버십 81개사로 확대 - 포커스인천",
+          "source": "포커스인천",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZ1lWVDdSVnNQTnljelc5WnAxR05VeVdGQmlUd2JKTFhMLTQzcHV1UTgxVU84N01uT1lUbXlGTDctUTFDRzNseUQ4OGRlNW5Nc05LeGhKd1BweGc5enhBbmJDaXI5Z1dDeFR0V2Rn0gFyQVVfeXFMUF9XSVkyd2U4RW02S1dRUWNYdUhFVjkzTWFpTUNxeFRhTHlIRTFfZDZaRUFMWl9rZWt2V21Ha0laYVdsNXBjaHRaRHlyZE1Gd093aHNJdW9rN3phMFJPWWxPRXZmZWRfZjB2Y1FWVWVIdVJn?oc=5",
+          "published_at": "2026-12-05T14:01+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -250,28 +250,28 @@
         },
         {
           "category": "바이오",
-          "title": "검은 숯이 만드는 푸른 변화 바이오차의 원리와 미래 - 국가기후위기대응위원회",
-          "source": "국가기후위기대응위원회",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3BDTFU2OWZYclZaZUVnc3hZVTZ6QTRlR1JOTE9jdUJZeWdYZEpuX19CMl9mX3lnczQxZ2g2b0dxVjUzT1VoanJFUVhzcEIzbUhBdWVmRnhXQTFHelBmS3M2X19iTXd6bFJRc19IUkE3YVVZZGlTM2dMN0FTQVlEUW5DOTVtU0RCOXR4a21FOUFBMzVYV3dUeVlWOXFKTUVYWWtpc0NnYzBIOFVNMGNXTmpxMGNzal9seGZ2dXY3TjNSQnpseHhhUlhfRC1pTktPSEZLZVhLd2w?oc=5",
-          "published_at": "2026-12-05T03:30+00:00",
-          "sentiment": "positive",
-          "kind": "news"
-        },
-        {
-          "category": "바이오",
-          "title": "아델 이어 이노보도 공모 철회…바이오 IPO 냉기 확산 - 데일리팜",
-          "source": "데일리팜",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYQXk1TXdtS0plNmFCaFJmdjFhanJNQm1ma1JGN2JXaDEwaDFjcjZ6TUtGVDVuZVRaenR1LXl4RDVucmY1enFzdUlUWHVxUDNMSHQzRG1ORE85R21lSWZJeW1rV0k?oc=5",
-          "published_at": "2026-12-04T21:00+00:00",
+          "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
+          "published_at": "2026-12-04T22:00+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "바이오",
-          "title": "롯데바이오 파트너 알보텍, 美 바이오시밀러 3종 허가…특허 분쟁 변수 - 메디코파마",
-          "source": "메디코파마",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ZRzFQd2NCQm55bElLSWZYYWVpTndlRTMxSFpzT2ltenBnVmtoSXRZZVFMWUt5Tk9qMWFoVWJ3SGlNQ2FBQU5IRm40ZHY5Zk1pV3h5M3BuOHFHOUI2MnhVR3FkYWpKNTZPWkp2Q0RIUW02UQ?oc=5",
-          "published_at": "2026-12-04T22:50+00:00",
+          "title": "삼성바이오, 알테오젠 ‘아이럭스비’ 생산 수주…글로벌 공급망 확대 - 산경투데이",
+          "source": "산경투데이",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzTHlZbXpmUjlBZnhfaFNWUkxTbkF2Zm1PMkNVX3FDTzhiREpyTDkzOTRSVldvLVFPUWJ4N29zWGlHTzhxa2lHdER4WmFMWnlGcmlBa1RsQ0plVnBqSVJnWGM1bFQ4Z1NxdXpIZWV3YzPSAXRBVV95cUxQR2lzaGJ0RzVwR2ZheE9YLUJaX0xPUXFtcVpVSjB3amtPM3o0VXNRQm5vZnMyRkN6WHlQRHV5QUVzSWw3ZHBPbE4wcHJOZGNlOFhJRkNwa2tqbUd3cktaNjVWdEhZNGVBY3EzUi1fZkttajhxTQ?oc=5",
+          "published_at": "2026-12-05T01:48+00:00",
+          "sentiment": "positive",
+          "kind": "news"
+        },
+        {
+          "category": "바이오",
+          "title": "빌 게이츠가 세운 재단, 서울에 둥지 튼 이유…韓 바이오·AI에 주목 - 중앙일보",
+          "source": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CT3lyaWFPMlltRXVyYkNkRUFtbnJ5UTBlNF9GQjVCNGZzWm1Ka0NUTUJBc3A1b1VORTdCVUszM0hMdkZrZFpZbVJFZ1BvbEZyNkkwcTln?oc=5",
+          "published_at": "2026-12-05T03:00+00:00",
           "sentiment": "neutral",
           "kind": "news"
         }
@@ -279,7 +279,7 @@
       "errors": []
     },
     "youtube": {
-      "generated_at": "2026-12-05T12:21+00:00",
+      "generated_at": "2026-12-05T20:45+00:00",
       "videos": [],
       "errors": [
         {
@@ -297,7 +297,7 @@
       ]
     },
     "us_market": {
-      "generated_at": "2026-12-05T12:21+00:00",
+      "generated_at": "2026-12-05T20:45+00:00",
       "posture": "caution",
       "rule": "미국장 부담이 일부 있어 고점 추격보다 확인 매매",
       "risk_hits": [
@@ -393,36 +393,15 @@
       "errors": []
     },
     "market_regime": {
-      "posture": "risk_off",
-      "positive_count": 4,
-      "negative_count": 4,
-      "risk_hits": [
-        {
-          "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합 - 연합뉴스",
-          "source": "연합뉴스",
-          "kind": "news"
-        },
-        {
-          "title": "[시황발자국] 12월 5일(토) 주말 해외 시황 : 엔비디아(-7.81%)·필반지수(-6.40%) 급락! '오픈AI 매출 둔화·회계 보고서 지연·고용 쇼크' 3중 악재 심층 분석 - 네이버 프리미엄콘텐츠",
-          "source": "네이버 프리미엄콘텐츠",
-          "kind": "news"
-        },
-        {
-          "title": "“한국만 이런 줄 알았는데”…위기의 현대차, 돌파구는? [경제한방] - KBS 뉴스",
-          "source": "KBS 뉴스",
-          "kind": "news"
-        },
-        {
-          "title": "검은 숯이 만드는 푸른 변화 바이오차의 원리와 미래 - 국가기후위기대응위원회",
-          "source": "국가기후위기대응위원회",
-          "kind": "news"
-        }
-      ],
+      "posture": "caution",
+      "positive_count": 3,
+      "negative_count": 2,
+      "risk_hits": [],
       "us_posture": "caution",
       "us_risk_hits": [
         "미국 10년금리 상승"
       ],
-      "rule": "신규 매수는 GATE 통과 종목만 소액 검토"
+      "rule": "미국장 부담이 있어 신규 매수 기준을 높이고 추격매수 금지"
     },
     "scan": {
       "rows": [
@@ -962,170 +941,170 @@
         {
           "ticker": "005930",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:29+09:00",
+            "now": "2026-12-06T05:45:22+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "000660",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:30+09:00",
+            "now": "2026-12-06T05:45:23+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "207940",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:31+09:00",
+            "now": "2026-12-06T05:45:23+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "035420",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:32+09:00",
+            "now": "2026-12-06T05:45:24+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "005380",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:33+09:00",
+            "now": "2026-12-06T05:45:25+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "000270",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:34+09:00",
+            "now": "2026-12-06T05:45:26+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "068270",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:34+09:00",
+            "now": "2026-12-06T05:45:27+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "012450",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:35+09:00",
+            "now": "2026-12-06T05:45:27+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "329180",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:36+09:00",
+            "now": "2026-12-06T05:45:28+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "034020",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:37+09:00",
+            "now": "2026-12-06T05:45:29+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "069500",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:38+09:00",
+            "now": "2026-12-06T05:45:29+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         },
         {
           "ticker": "229200",
           "latest_data_date": "2026-12-04",
-          "age_days": 1,
-          "fresh": true,
+          "age_days": 2,
+          "fresh": false,
           "clock": {
-            "now": "2026-12-05T21:21:39+09:00",
+            "now": "2026-12-06T05:45:30+09:00",
             "is_weekday": false,
             "is_open": false,
             "session": "CLOSED",
             "note": "Daily OHLCV can lag during or right after market hours."
           },
-          "warning": ""
+          "warning": "Latest OHLCV data is stale; block paper-trading candidates until refreshed."
         }
       ],
       "errors": []
@@ -1142,13 +1121,13 @@
         "label": "SK hynix",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": 2,
+        "score": 1,
         "signal_score": -3,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 1,
         "top_mover_context": null,
-        "catalyst_hits": 1,
+        "catalyst_hits": 0,
         "signals": {
           "buy": 0,
           "sell": 1,
@@ -1159,28 +1138,28 @@
         "top_news": [
           {
             "category": "국내 시장",
-            "title": "외국인 7.9조 유입…반도체 랠리 지속될까 - 엠에스투데이",
-            "source": "엠에스투데이",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02OW50SGZTX3lFa2MzVEsyWldHa01CclJLSTdpS3FfZUY0MWJvR2syWVVVcXMzNVlPSWljVkluLUVvaGd4djRyaXlZR0tMVWppeVVMbGw3OE40MklKM0lRVnlJUnhzR0I1R1h6eHpyVHHSAXBBVV95cUxNNjludEhmU195RWtjM1RLMlpXR2tNQnJSS0k3aUtxX2VGNDFib0drMllVVXFzMzVZT0lpY1ZJbi1Fb2hneHY0cml5WUdLTFVqaXlVTGxsNzhONDJJSjNJUVZ5SVJ4c0dCNUdYenh6clRx?oc=5",
-            "published_at": "2026-12-04T01:58+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
-            "category": "환율/금리",
-            "title": "[다음주 환율전망] 강달러에도 원화 강세…반도체發 환율 하락 이어지나 - 굿모닝경제",
-            "source": "굿모닝경제",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVmdmbWFhX00wd1hCQlowRG5MRFhMOFRydVI5ZXZMSUtxVDViRUkwTkJBeTVuR1piRXJVTjVicGpCc1VuWXhaNEJrbmw4OWxtNmM0cTBUVWkwU1dCaHJGYVlic2hZYmt4eEJnRA?oc=5",
-            "published_at": "2026-12-04T22:00+00:00",
+            "title": "삼성전자·SK하이닉스에만 82조원 넘게 쏠렸다…개미들이 주목해야 할 ‘1월의 변수’ - 데일리25",
+            "source": "데일리25",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeWVURC1iNWFYQXpWNDRyMFRTSXFRdm8wQWl4eDk2Zlg4YmFsYzl2QU5hUFJsdGx4WnVZcTV0MkpWejVMZDNkYlkwYU02cVFXLXVpakxqRnlTTlRXVmh0QjlsbmZ0d1FjcUdNNw?oc=5",
+            "published_at": "2026-12-05T15:30+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "반도체",
-            "title": "로이터 \"SK하이닉스, '60조원 규모' 美 뉴욕 공장 계획 철회\" - 이코노미스트",
-            "source": "이코노미스트",
-            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE0yYkFPVC1nb0pOb1pCWWRBR3kzVl9kQzdtbWVEV2E0Y29oU1BRckhfSnhPYWRIeVN2bW9POUYyQmd5TzJRaEpWN0xkS2JtXzZic1I4ZFQwYnREZmlEYkxJV2h3?oc=5",
-            "published_at": "2026-12-05T07:45+00:00",
+            "title": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감 - 머니투데이",
+            "source": "머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
+            "published_at": "2026-12-05T19:18+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "반도체",
+            "title": "삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ - 데일리25",
+            "source": "데일리25",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwMUFtekhPRS1UbC1lVEMtWGdfNVZZOGxIUkVQNi1jbEJkdjRzT2xTZWpGdXJBXzRGdFUxd3E5UEFwUXE3OWpIMmtIV3BWR1VkanIybzg3VjRjZm9XRkFuSGxNVmFWN0c2RHctWQ?oc=5",
+            "published_at": "2026-12-05T15:50+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1192,13 +1171,13 @@
         "label": "Samsung Electronics",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": 2,
+        "score": 1,
         "signal_score": -3,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 1,
         "top_mover_context": null,
-        "catalyst_hits": 1,
+        "catalyst_hits": 0,
         "signals": {
           "buy": 0,
           "sell": 1,
@@ -1209,28 +1188,28 @@
         "top_news": [
           {
             "category": "국내 시장",
-            "title": "외국인 7.9조 유입…반도체 랠리 지속될까 - 엠에스투데이",
-            "source": "엠에스투데이",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02OW50SGZTX3lFa2MzVEsyWldHa01CclJLSTdpS3FfZUY0MWJvR2syWVVVcXMzNVlPSWljVkluLUVvaGd4djRyaXlZR0tMVWppeVVMbGw3OE40MklKM0lRVnlJUnhzR0I1R1h6eHpyVHHSAXBBVV95cUxNNjludEhmU195RWtjM1RLMlpXR2tNQnJSS0k3aUtxX2VGNDFib0drMllVVXFzMzVZT0lpY1ZJbi1Fb2hneHY0cml5WUdLTFVqaXlVTGxsNzhONDJJSjNJUVZ5SVJ4c0dCNUdYenh6clRx?oc=5",
-            "published_at": "2026-12-04T01:58+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
-            "category": "환율/금리",
-            "title": "[다음주 환율전망] 강달러에도 원화 강세…반도체發 환율 하락 이어지나 - 굿모닝경제",
-            "source": "굿모닝경제",
-            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1JVmdmbWFhX00wd1hCQlowRG5MRFhMOFRydVI5ZXZMSUtxVDViRUkwTkJBeTVuR1piRXJVTjVicGpCc1VuWXhaNEJrbmw4OWxtNmM0cTBUVWkwU1dCaHJGYVlic2hZYmt4eEJnRA?oc=5",
-            "published_at": "2026-12-04T22:00+00:00",
+            "title": "삼성전자·SK하이닉스에만 82조원 넘게 쏠렸다…개미들이 주목해야 할 ‘1월의 변수’ - 데일리25",
+            "source": "데일리25",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FeWVURC1iNWFYQXpWNDRyMFRTSXFRdm8wQWl4eDk2Zlg4YmFsYzl2QU5hUFJsdGx4WnVZcTV0MkpWejVMZDNkYlkwYU02cVFXLXVpakxqRnlTTlRXVmh0QjlsbmZ0d1FjcUdNNw?oc=5",
+            "published_at": "2026-12-05T15:30+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "반도체",
-            "title": "[그래픽] SK하이닉스 미국 반도체 공장 건설 계획 - 연합뉴스 한민족센터",
-            "source": "연합뉴스 한민족센터",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBKWktocFZsS0VuSzRCZ2V4QzhPbzF6dnZoYlVMR2NrUUFldHZ4R29zaEwtUDN4bFhIMXFiYjdNVWFQUjFhdzQ1WldRbFlNWHB5MnFLSWhLUlhNWDEwWnFEYjAtRFFyZ2NvS2IwWUVwVnk1RUc4?oc=5",
-            "published_at": "2026-12-05T07:12+00:00",
+            "title": "\"반도체 지배하는 자가 미래 지배\"…트럼프, TSMC 공장 착공식서 자신감 - 머니투데이",
+            "source": "머니투데이",
+            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQ1g5cGZyWkM5T1VESy0zOTIzTnp2WkloLU1DVzRMX3B2cXlIRnBkYzA3V2R5Zi03YTZkU0FQZWRSaE10cXhETnVYQnExaVRpSXdsYlNWeXhNSTJIdmx5eEVJd3NwS0RB0gFuQVVfeXFMT1RPUFJmS1Fjb3AtUU5uMW8zZGpQZ1RGQUFhVV9EeDRaMnBYZ0wxcDdZSkN4QTkwZkJCSk1TX280eGQwcnhFRVgwek1VQWIwVzlWa2dzazYwQ1dQOVdzQ1htMndwWXFXMWo2MEUyeFE?oc=5",
+            "published_at": "2026-12-05T19:18+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "반도체",
+            "title": "삼성전자·SK하이닉스 반도체 호황이라는데…59.5%에서 24.5%로 낮아진 ‘이 숫자’ - 데일리25",
+            "source": "데일리25",
+            "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBwMUFtekhPRS1UbC1lVEMtWGdfNVZZOGxIUkVQNi1jbEJkdjRzT2xTZWpGdXJBXzRGdFUxd3E5UEFwUXE3OWpIMmtIV3BWR1VkanIybzg3VjRjZm9XRkFuSGxNVmFWN0c2RHctWQ?oc=5",
+            "published_at": "2026-12-05T15:50+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1242,9 +1221,9 @@
         "label": "Hyundai Motor",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": 1,
+        "score": 0,
         "signal_score": -3,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 0,
         "top_mover_context": null,
@@ -1259,28 +1238,28 @@
         "top_news": [
           {
             "category": "자동차/배터리",
-            "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대 - 전자신문",
-            "source": "전자신문",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TRXZXbFNKQ2VsX2RUUUVtVEpoUnp3NlpnazFsWTJIN0U2MzFCalVUQThIZjFRTEVRUEc3ZHh2VFl6WXZkckgyNXRBOUlDZw?oc=5",
-            "published_at": "2026-12-05T08:09+00:00",
-            "sentiment": "positive",
-            "kind": "news"
-          },
-          {
-            "category": "자동차/배터리",
-            "title": "미국선 현대차가 무인택시 굴리는데 한국은 아직 운전자 보조…‘제2의 위피’ 되나 - 주간경향",
-            "source": "주간경향",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDVmp4WjhYSG9nQXFoYnhVamdQNVUxQ292TktvTzlWRVBsZnJ0MTQyRWhlbTc3R01lWjVZT2Q0UlBXWlJTa3FjWVdXVnA1NkRXdHBBbEhQUThSWWVqN3c?oc=5",
-            "published_at": "2026-12-05T08:17+00:00",
+            "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수 - 글로벌이코노믹",
+            "source": "글로벌이코노믹",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzVoODRYUzEwSWRZcWIxemkzYVR4cGZHdzF3QVp0WkhyaHdidGM5dW0xQ3JxOEhRSEVXTDkwM2k3VGNYZkNrVnNNWTJTT2psT2JLLU5KTlVNcVVXRXNFRUo4U3RnaEtDb3RZYWs3Skdsd25veWhSd1lQX1drQ25TTndZOG0?oc=5",
+            "published_at": "2026-12-05T18:50+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "자동차/배터리",
-            "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기 - 더구루",
-            "source": "더구루",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
-            "published_at": "2026-12-05T00:29+00:00",
+            "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 더팩트",
+            "source": "더팩트",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Q1lVSmdObXg3eEJtZDM5WlgxWlBmMW41WHVNRHZqS0QwaFpnWnFNY3R5dlotVlVNMzhhR2habk9wR0tsTnRjQzB4aXR2TzJBZDU2NQ?oc=5",
+            "published_at": "2026-12-05T15:03+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "자동차/배터리",
+            "title": "[K전기차의 대반격①] 메이드인 차이나 '車해전술'…저가형부터 4억대까지 쏟아내 - 뉴시스",
+            "source": "뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQzRHVVc5cWtvYXFCMmFFRXZraUJuZkU4ektES0JNVVEtVnBUVktzQlNWc0p5SldLZl8wUFNabHlhYmF6a0djWXBoS3h2d01URUxZVG1YMFFSRFBCOEZLNNIBeEFVX3lxTE5KLTNVQ01BTXhBYm9tV3Awd0x3ajZwVERKR0R0Q1B5cnJDb2dtbjZrN2ZuVV9Gd09xS240UHpKTTdoX2pWbHNQTlRsczltWmNuWkFVSzcwMkt3RndlcVZoeUlpVGFoNkhJRW4zMHctNmxFY3ZzLVdYSA?oc=5",
+            "published_at": "2026-12-05T20:00+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1292,9 +1271,9 @@
         "label": "Celltrion",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": 1,
+        "score": 0,
         "signal_score": -3,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 0,
         "top_mover_context": null,
@@ -1309,10 +1288,10 @@
         "top_news": [
           {
             "category": "바이오",
-            "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
-            "source": "연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
-            "published_at": "2026-12-04T22:00+00:00",
+            "title": "인천경제청, K-바이오랩허브 멤버스데이 개최…멤버십 81개사로 확대 - 포커스인천",
+            "source": "포커스인천",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZ1lWVDdSVnNQTnljelc5WnAxR05VeVdGQmlUd2JKTFhMLTQzcHV1UTgxVU84N01uT1lUbXlGTDctUTFDRzNseUQ4OGRlNW5Nc05LeGhKd1BweGc5enhBbmJDaXI5Z1dDeFR0V2Rn0gFyQVVfeXFMUF9XSVkyd2U4RW02S1dRUWNYdUhFVjkzTWFpTUNxeFRhTHlIRTFfZDZaRUFMWl9rZWt2V21Ha0laYVdsNXBjaHRaRHlyZE1Gd093aHNJdW9rN3phMFJPWWxPRXZmZWRfZjB2Y1FWVWVIdVJn?oc=5",
+            "published_at": "2026-12-05T14:01+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
@@ -1327,11 +1306,11 @@
           },
           {
             "category": "바이오",
-            "title": "검은 숯이 만드는 푸른 변화 바이오차의 원리와 미래 - 국가기후위기대응위원회",
-            "source": "국가기후위기대응위원회",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3BDTFU2OWZYclZaZUVnc3hZVTZ6QTRlR1JOTE9jdUJZeWdYZEpuX19CMl9mX3lnczQxZ2g2b0dxVjUzT1VoanJFUVhzcEIzbUhBdWVmRnhXQTFHelBmS3M2X19iTXd6bFJRc19IUkE3YVVZZGlTM2dMN0FTQVlEUW5DOTVtU0RCOXR4a21FOUFBMzVYV3dUeVlWOXFKTUVYWWtpc0NnYzBIOFVNMGNXTmpxMGNzal9seGZ2dXY3TjNSQnpseHhhUlhfRC1pTktPSEZLZVhLd2w?oc=5",
-            "published_at": "2026-12-05T03:30+00:00",
-            "sentiment": "positive",
+            "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
+            "source": "연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
+            "published_at": "2026-12-04T22:00+00:00",
+            "sentiment": "neutral",
             "kind": "news"
           }
         ],
@@ -1430,9 +1409,9 @@
         "label": "NAVER",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -8,
+        "score": -6,
         "signal_score": -12,
-        "source_score": 4,
+        "source_score": 6,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 0,
         "top_mover_context": null,
@@ -1455,21 +1434,62 @@
             "kind": "news"
           },
           {
-            "category": "미국 시장",
-            "title": "'황 리스크'에 출렁…AI주 급락에도 S&P 500 주간 보합 - 연합뉴스",
-            "source": "연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxeG1idzM1NUJJVkhTNXdIbURQR2JEM1U4UGllNmVnaGI2UjhoU0NzTm9BNjNlZ1RNazVrUVJmMnFIQ2hZbmRadmJ4bnRBc0phMjRoWVM4TWh2RjjSAWBBVV95cUxQeHFybGdncEhlVGZReUI1Z1lOcXVxQUpHU3d4SFhOdkpfU2praXF1eUs1TDFFQWdkWGxjM2p5cjJxNnh4U0JTMkRuVjdIc3RLbFF6TEVyUXhzODRQQjZjeFE?oc=5",
-            "published_at": "2026-12-05T02:16+00:00",
-            "sentiment": "negative",
+            "category": "반도체",
+            "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상 - AI타임스",
+            "source": "AI타임스",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE80bmF1OTBTVy1GRXBZMlJtcmh5NDlYaEl6RU02aGVVQ2hoWFMxcXBjeGZkVVl2aVZpdlpwWTBaQ29fRnFidkh6WnpnN3lmY0cwMTlRMzhEcEhNMHZHR2JUUDIxbEwtMlNDLUE?oc=5",
+            "published_at": "2026-12-05T09:05+00:00",
+            "sentiment": "neutral",
             "kind": "news"
           },
           {
+            "category": "바이오",
+            "title": "빌 게이츠가 세운 재단, 서울에 둥지 튼 이유…韓 바이오·AI에 주목 - 중앙일보",
+            "source": "중앙일보",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5CT3lyaWFPMlltRXVyYkNkRUFtbnJ5UTBlNF9GQjVCNGZzWm1Ka0NUTUJBc3A1b1VORTdCVUszM0hMdkZrZFpZbVJFZ1BvbEZyNkkwcTln?oc=5",
+            "published_at": "2026-12-05T03:00+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          }
+        ],
+        "top_youtube": []
+      },
+      {
+        "ticker": "329180",
+        "label": "HD Hyundai Heavy Industries",
+        "action": "SELL_REVIEW",
+        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
+        "score": -8,
+        "signal_score": -12,
+        "source_score": 4,
+        "top_mover_adjustment": 0,
+        "us_market_adjustment": 0,
+        "top_mover_context": null,
+        "catalyst_hits": 2,
+        "signals": {
+          "buy": 0,
+          "sell": 4,
+          "wait": 0
+        },
+        "news_count": 2,
+        "youtube_count": 0,
+        "top_news": [
+          {
             "category": "미국 시장",
-            "title": "[시황발자국] 12월 5일(토) 주말 해외 시황 : 엔비디아(-7.81%)·필반지수(-6.40%) 급락! '오픈AI 매출 둔화·회계 보고서 지연·고용 쇼크' 3중 악재 심층 분석 - 네이버 프리미엄콘텐츠",
-            "source": "네이버 프리미엄콘텐츠",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQekRTaHJuRFBQR3VfMURvLS1pd3JJVlRNamtwdkgtZEFqV0NOZVgyMzBTT3gzQ2NWMkhQcF9weXBXQzU3R1dDbzU3X0lyWWF6c1Zxbkk5SFBSb3FjNzhiUDN5UzBoUW5HZlluOWV6aHFvaXVESklyQVp2MnJ0WmZBMnhwTGxLSnN0?oc=5",
-            "published_at": "2026-12-05T05:47+00:00",
-            "sentiment": "negative",
+            "title": "美 증시, 하루 23시간 거래…7일부터 한국 낮에도 나스닥 거래 - 조선일보",
+            "source": "조선일보",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmJVUnVDVldwMi1za3hjUXRxVkJiVnF4bWdJTDdjM0lHeHhkNDliVm5VRTRXQ1UxUjdoM0V4NjNuNEloWkNCVUlRTXFkRjIyMEN1cURQa1ZsakdRbVpmWlVQV2d5QTgzMmdKUDNqMjhpLUdkeHhHZXdxTHV2Q3UyLVRhVjBWd2RkcmlMYnhB?oc=5",
+            "published_at": "2026-12-05T05:54+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "반도체",
+            "title": "삼성전자, 10조원 넘는 '역대 최대 빅딜' 눈앞…이번엔 '열' 잡는 기업 - 주간조선",
+            "source": "주간조선",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FX2pRa0tzSENoXzgyOEsxRXVNT0JpZ0JBUHlMLXFDLVFQZU9CV1dLUXF3dHB1aXZfdXNuU0QxTUppbXBhOTNpWThlRlhhQ1VEVEpSMlduNzVoUWNPSlk5eXZqREhBSFN4ZDU4?oc=5",
+            "published_at": "2026-12-05T13:38+00:00",
+            "sentiment": "neutral",
             "kind": "news"
           }
         ],
@@ -1480,9 +1500,9 @@
         "label": "Samsung Biologics",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -8,
+        "score": -9,
         "signal_score": -12,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 0,
         "top_mover_context": null,
@@ -1497,10 +1517,10 @@
         "top_news": [
           {
             "category": "바이오",
-            "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
-            "source": "연합뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
-            "published_at": "2026-12-04T22:00+00:00",
+            "title": "인천경제청, K-바이오랩허브 멤버스데이 개최…멤버십 81개사로 확대 - 포커스인천",
+            "source": "포커스인천",
+            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9XZ1lWVDdSVnNQTnljelc5WnAxR05VeVdGQmlUd2JKTFhMLTQzcHV1UTgxVU84N01uT1lUbXlGTDctUTFDRzNseUQ4OGRlNW5Nc05LeGhKd1BweGc5enhBbmJDaXI5Z1dDeFR0V2Rn0gFyQVVfeXFMUF9XSVkyd2U4RW02S1dRUWNYdUhFVjkzTWFpTUNxeFRhTHlIRTFfZDZaRUFMWl9rZWt2V21Ha0laYVdsNXBjaHRaRHlyZE1Gd093aHNJdW9rN3phMFJPWWxPRXZmZWRfZjB2Y1FWVWVIdVJn?oc=5",
+            "published_at": "2026-12-05T14:01+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
@@ -1515,36 +1535,14 @@
           },
           {
             "category": "바이오",
-            "title": "검은 숯이 만드는 푸른 변화 바이오차의 원리와 미래 - 국가기후위기대응위원회",
-            "source": "국가기후위기대응위원회",
-            "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOb3BDTFU2OWZYclZaZUVnc3hZVTZ6QTRlR1JOTE9jdUJZeWdYZEpuX19CMl9mX3lnczQxZ2g2b0dxVjUzT1VoanJFUVhzcEIzbUhBdWVmRnhXQTFHelBmS3M2X19iTXd6bFJRc19IUkE3YVVZZGlTM2dMN0FTQVlEUW5DOTVtU0RCOXR4a21FOUFBMzVYV3dUeVlWOXFKTUVYWWtpc0NnYzBIOFVNMGNXTmpxMGNzal9seGZ2dXY3TjNSQnpseHhhUlhfRC1pTktPSEZLZVhLd2w?oc=5",
-            "published_at": "2026-12-05T03:30+00:00",
-            "sentiment": "positive",
+            "title": "삼성바이오로직스, 알테오젠 '아이럭스비' 원료 위탁생산 - 연합뉴스",
+            "source": "연합뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11R1NWS3J0YmVlS0ZiSml2d0daeTR6a3cxOXRPb1R3MjVQS0dSdnlNSWxFMXI1VEkzejBFVXRkWmd6c2VVTXVhZjE2QlZmTlUyUE5tQlhUVGlETFnSAWBBVV95cUxNQ1NkQ3NBWS0xZ0VmTUppRmxvZy04YUJZZWVxSTFKeUYwbjlHVTVaSjRXZURMYUxRQW1FZ1FHNHQ0RFk0MmE4Ui02LWlnT2ZHRFRRMDZGdnR3SURwU09PcFQ?oc=5",
+            "published_at": "2026-12-04T22:00+00:00",
+            "sentiment": "neutral",
             "kind": "news"
           }
         ],
-        "top_youtube": []
-      },
-      {
-        "ticker": "329180",
-        "label": "HD Hyundai Heavy Industries",
-        "action": "SELL_REVIEW",
-        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -12,
-        "signal_score": -12,
-        "source_score": 0,
-        "top_mover_adjustment": 0,
-        "us_market_adjustment": 0,
-        "top_mover_context": null,
-        "catalyst_hits": 0,
-        "signals": {
-          "buy": 0,
-          "sell": 4,
-          "wait": 0
-        },
-        "news_count": 0,
-        "youtube_count": 0,
-        "top_news": [],
         "top_youtube": []
       },
       {
@@ -1552,9 +1550,9 @@
         "label": "Kia",
         "action": "CATALYST_WATCH",
         "reason": "촉매/뉴스는 있지만 최신 BUY 신호는 아직 없음",
-        "score": 4,
+        "score": 3,
         "signal_score": 0,
-        "source_score": 4,
+        "source_score": 3,
         "top_mover_adjustment": 0,
         "us_market_adjustment": 0,
         "top_mover_context": null,
@@ -1569,28 +1567,28 @@
         "top_news": [
           {
             "category": "자동차/배터리",
-            "title": "전기차 충전업계, 대기업·대형 자본으로 재편 가속…초고속 인프라 등 편익 개선 기대 - 전자신문",
-            "source": "전자신문",
-            "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1TRXZXbFNKQ2VsX2RUUUVtVEpoUnp3NlpnazFsWTJIN0U2MzFCalVUQThIZjFRTEVRUEc3ZHh2VFl6WXZkckgyNXRBOUlDZw?oc=5",
-            "published_at": "2026-12-05T08:09+00:00",
-            "sentiment": "positive",
-            "kind": "news"
-          },
-          {
-            "category": "자동차/배터리",
-            "title": "전기차 배터리, 수명 넘어 공장·데이터센터로 제2 전성기 - 더구루",
-            "source": "더구루",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZWldmc2Fub2h4cG1CYVlWR096X1RqOHYzNVpSeE5jQjRVd3ZEaDJ5RUdrSTZlN3RNZHlNUUQ2YWZVXzBQNWtYVEx2UnRQZDIzS1BzcVhTcE13czlWNlE?oc=5",
-            "published_at": "2026-12-05T00:29+00:00",
+            "title": "현대차, 중국 전략 전기차 '머큐리 콘셉트'로 100초 배터리 교환 승부수 - 글로벌이코노믹",
+            "source": "글로벌이코노믹",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzVoODRYUzEwSWRZcWIxemkzYVR4cGZHdzF3QVp0WkhyaHdidGM5dW0xQ3JxOEhRSEVXTDkwM2k3VGNYZkNrVnNNWTJTT2psT2JLLU5KTlVNcVVXRXNFRUo4U3RnaEtDb3RZYWs3Skdsd25veWhSd1lQX1drQ25TTndZOG0?oc=5",
+            "published_at": "2026-12-05T18:50+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "자동차/배터리",
-            "title": "익산서 주차된 전기차 화재, 배터리 열폭주 추정 - 전북도민일보",
-            "source": "전북도민일보",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xX2p6dllFUWZiS08xSDY2UjBmS0pWNy1xRWNkVnFyRXljX2kwanoyMDJjRnN4WXhGY09XR0NlSmFZaXBTT2dXYVlhczI5Y1I3SklUTnBVZHh4OGVBOWswYUg1TnJhZEVSa0Uw?oc=5",
-            "published_at": "2026-12-05T10:39+00:00",
+            "title": "[비즈토크] 현대차, 30년 만의 국내 신공장…전기차 세액공제 업고 승부수 - 더팩트",
+            "source": "더팩트",
+            "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5Q1lVSmdObXg3eEJtZDM5WlgxWlBmMW41WHVNRHZqS0QwaFpnWnFNY3R5dlotVlVNMzhhR2habk9wR0tsTnRjQzB4aXR2TzJBZDU2NQ?oc=5",
+            "published_at": "2026-12-05T15:03+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "자동차/배터리",
+            "title": "[K전기차의 대반격①] 메이드인 차이나 '車해전술'…저가형부터 4억대까지 쏟아내 - 뉴시스",
+            "source": "뉴시스",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wQzRHVVc5cWtvYXFCMmFFRXZraUJuZkU4ektES0JNVVEtVnBUVktzQlNWc0p5SldLZl8wUFNabHlhYmF6a0djWXBoS3h2d01URUxZVG1YMFFSRFBCOEZLNNIBeEFVX3lxTE5KLTNVQ01BTXhBYm9tV3Awd0x3ajZwVERKR0R0Q1B5cnJDb2dtbjZrN2ZuVV9Gd09xS240UHpKTTdoX2pWbHNQTlRsczltWmNuWkFVSzcwMkt3RndlcVZoeUlpVGFoNkhJRW4zMHctNmxFY3ZzLVdYSA?oc=5",
+            "published_at": "2026-12-05T20:00+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
