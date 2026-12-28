@@ -1,10 +1,37 @@
 {
-  "message": "뉴스/시황 브리핑 2026-12-28T10:39+00:00\nMarket posture: risk_off | 신규 매수는 GATE 통과 종목만 소액 검토\n미국장 체크: risk_off | 미국장/환율/금리 부담이 커서 신규 매수 기준을 높이고 추격매수 금지\nGATE candidates: 1\nSELL review: 10\nCatalyst watch: 1\nUS signals: risk 미국 반도체 약세, 한국 ETF 약세, 원화 약세 / support S&P500 강세, Nasdaq 강세\nUS tape: SPY 2.93% / QQQ 2.02% / SOXX -4.72% / EWY -1.62% / ^VIX -1.5% / KRW=X 0.58% / CL=F -3.68%\nGATE:\n- 068270 Celltrion score 1 US -3 BUY 1 news 3 yt 0\nSELL_REVIEW:\n- 005380 Hyundai Motor score -1 SELL 1 news 3\n- 012450 Hanwha Aerospace score -6 SELL 1 news 0\n- 329180 HD Hyundai Heavy Industries score -7 SELL 2 news 1\n- 035420 NAVER score -8 SELL 4 news 3\n- 000270 Kia score -8 SELL 2 news 1\n- 034020 Doosan Enerbility score -9 SELL 2 news 0\nCATALYST_WATCH:\n- 207940 Samsung Biologics score 1 news 3 yt 0\nHeadlines:\n- [국내 시장] 기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락 - https://www.theconnectmoney.com/\n- [국내 시장] [장중수급포착] 로보티즈, 외국인/기관 동시 순매수… 주가 +6.59% - 뉴스핌\n- [국내 시장] [마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도 - 자본시장뉴스\n- [국내 시장] 코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황] - 파이낸셜뉴스\n- [국내 시장] [증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스\n뉴스/시황 알림입니다. 매수/매도 신호는 별도 Paper 신호를 따릅니다.",
+  "message": "뉴스/시황 브리핑 2026-12-28T21:16+00:00\nMarket posture: caution | 미국장 부담이 있어 신규 매수 기준을 높이고 추격매수 금지\n미국장 체크: caution | 미국장 부담이 일부 있어 고점 추격보다 확인 매매\nGATE candidates: 1\nSELL review: 10\nCatalyst watch: 1\nUS signals: risk 미국 반도체 약세, 원화 약세 / support S&P500 강세\nUS tape: SPY 1.55% / QQQ 0.11% / SOXX -4.12% / EWY -0.33% / ^VIX -10.95% / KRW=X 0.52% / CL=F -4.91%\nGATE:\n- 068270 Celltrion score 3 US -1 BUY 1 news 3 yt 0\nSELL_REVIEW:\n- 005380 Hyundai Motor score -1 SELL 1 news 3\n- 000270 Kia score -4 SELL 2 news 3\n- 012450 Hanwha Aerospace score -4 SELL 1 news 0\n- 329180 HD Hyundai Heavy Industries score -5 SELL 2 news 1\n- 034020 Doosan Enerbility score -7 SELL 2 news 0\n- 069500 KODEX 200 score -10 SELL 4 news 2\nCATALYST_WATCH:\n- 207940 Samsung Biologics score 2 news 3 yt 0\nHeadlines:\n- [국내 시장] 올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ - Chosunbiz\n- [국내 시장] 28일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목 - 한국경제\n- [국내 시장] 외국인 매수 증가에 힘입어 Rp3,640억 순매수 유입 - IDNFinancials\n- [국내 시장] 기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락 - https://www.theconnectmoney.com/\n- [국내 시장] [장중수급포착] 셀트리온, 외국인/기관 동시 순매수… 주가 +5.66% - 뉴스핌\n뉴스/시황 알림입니다. 매수/매도 신호는 별도 Paper 신호를 따릅니다.",
   "briefing": {
-    "generated_at": "2026-12-28T10:39+00:00",
+    "generated_at": "2026-12-28T21:16+00:00",
     "news": {
-      "generated_at": "2026-12-28T10:39+00:00",
+      "generated_at": "2026-12-28T21:16+00:00",
       "articles": [
+        {
+          "category": "국내 시장",
+          "title": "올해 외국인 순매도 ‘톱5’가 개인 순매수 ‘톱5’ - Chosunbiz",
+          "source": "Chosunbiz",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYjBadlBZYUo5Y0ZvcGJGVnV0d3F6V2d3OFJla2NwSmhxZkhQNEtWbDVVZ0dsZWNDc0htT0F5ZmhaMHlUMDdReVozMmxSWm5qUWlXbTNfZFhNSzYtQjUycmhFM2JIMXVCd19TZk1QLXg0a0lMS3l3S3NxTjhuSEg3WkdaeDFHRXFL0gGcAUFVX3lxTE03NDFoS3hGTDhhTjVTN2ZpRzM1Z19vamtmajdsR1VrZTQtQ25xb3ZtUmYxdWpoZzF6dDVaTExCZjJDdm84ZlRoUzFLR0JiaTBRQVE0Vkl6bmVIcVNycUxGR3duc28tOF9wczd3eV9rd0x2Rm55VXlNNWZQZHBHRXp6ajg4WXZiUmFTUUEwaGJVa1JQRFVrYWZuOWl0dQ?oc=5",
+          "published_at": "2026-12-28T15:36+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "국내 시장",
+          "title": "28일, 거래소 외국인 순매수상위에 전기,전자 업종 6종목 - 한국경제",
+          "source": "한국경제",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyVTFzZlJHd1BTVElCN3JxWWJqdlVuWnMzeXh0YllKTXBHQmt5Z0lJdkI1eXp3UmtVUlNDSG5tckU3WXhYRURhQTZYQU9aYzdRc3dwZ3ctd1gyQQ?oc=5",
+          "published_at": "2026-12-28T09:35+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "국내 시장",
+          "title": "외국인 매수 증가에 힘입어 Rp3,640억 순매수 유입 - IDNFinancials",
+          "source": "IDNFinancials",
+          "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQOUtFLTdFQ3YyZTUwMGFnNGxQazhIUlByZnpjVGhNZ1NqeUpNOGJJN3hUeDRETUJhbDAzV2JWNGFqcHYwUy1FWUZoN2w4WWpycXJkQzFQeHBCbW8wbGRia2IzMThzenRlNVhTNkFqMTJsU2VPRHdpQzJLZnc4V09QYUMwX21PdHFYMFF2OGJlTk5FbUMwMGJUcnRMQ0E2b2xyWU9UaDNndno4aHJNblp1Q1p3d2FhSGczZ0xUd2tIOVdrazNhSVN4dUsySTUyczJkNUZrWkZwQzBVU3IwSjc2ZHlsXzRpX0pxTFV2QUNBSzVGY2FkSkItNkpTRno1cjNLbDVQR3ZvckkyakZGZl9jbFB2ckNtTTgtdXl4bzlLNUlNSjlKcHlFSE9LZFVPOEVQc1dIWQ?oc=5",
+          "published_at": "2026-12-28T14:20+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
         {
           "category": "국내 시장",
           "title": "기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락 - https://www.theconnectmoney.com/",
@@ -16,37 +43,28 @@
         },
         {
           "category": "국내 시장",
-          "title": "[장중수급포착] 로보티즈, 외국인/기관 동시 순매수… 주가 +6.59% - 뉴스핌",
+          "title": "[장중수급포착] 셀트리온, 외국인/기관 동시 순매수… 주가 +5.66% - 뉴스핌",
           "source": "뉴스핌",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKaGh0SHhlYTJpTU03bV9ueEdEaENDRlEzenQyRElJR05QNEFNRmx3ZGFrSnY1NmtqMjZjaUI1SEdtaF9XUUdPNkhIb2oyRGU0ZHNZRDM5MXYtUXot?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwRlliaXRzRXFRS0FJY2JVY2ZzRU5QMWJOeEMxY1d2WmQ1aWRNVHFBNTlHN3RJSVdMelVoOVBUSXU0eTc4cHEwcDJKdGNTQ3VoQlRzYmRnZE9MckEy?oc=5",
           "published_at": "2026-12-28T02:30+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
-          "category": "국내 시장",
-          "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도 - 자본시장뉴스",
-          "source": "자본시장뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pQnhKbHAtZVF6ZGo4eGh0cmxuWWNGdkl2SEVVWjJuT1JlTjJFLVpBblZ1TGN3cUhRSDFkNGcyRlc2Wkoxcmk4OXdYVXNQVVR4WnNLVEJqT3llbnJBc2UwckJkbzAtelpX?oc=5",
-          "published_at": "2026-12-28T08:00+00:00",
-          "sentiment": "negative",
+          "category": "미국 시장",
+          "title": "美 앱티브-윈드리버, 엔비디아와 협력 확대 - 로봇신문",
+          "source": "로봇신문",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE03UGZqeHpNbFFtOTR6Y1hYbGVaTzFLMUZPZjVwZkdUNGRGem5qVG5lRlRzVHdkR29JQkt2SFhWR090ZG9JLW9vSGtZWTBycmxsTlE4SG12Qk5nanhrbGphdTRETU9CQXpxallBVQ?oc=5",
+          "published_at": "2026-12-28T17:07+00:00",
+          "sentiment": "neutral",
           "kind": "news"
         },
         {
-          "category": "국내 시장",
-          "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황] - 파이낸셜뉴스",
-          "source": "파이낸셜뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TSFhGYmU5ZnVlRnhXR3FEZGRhNEg0RkRaWnJKQ2VFQzktS1JUeF92ejQ1VmFyQnF4WVJVaFlmTWdKeG1NblVwR1lhd3A2N1lfcXltYkkzOTRUUQ?oc=5",
-          "published_at": "2026-12-28T05:19+00:00",
-          "sentiment": "negative",
-          "kind": "news"
-        },
-        {
-          "category": "국내 시장",
-          "title": "[증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스",
-          "source": "강릉뉴스",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9SajBNWURoOHlyMzJoZTY3UEE2NzRGTG9VU3R3OUg0Tk40Unc1U1hmV3RwdFVtX2x5MldhTFRUQzZNazFsX2xvU1d6OWVBeXB6Z3NybGV1RlFySTBZa2tSdm5vcW85bzZnU3BMR1ZKMA?oc=5",
-          "published_at": "2026-12-28T07:46+00:00",
+          "category": "미국 시장",
+          "title": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 - 한스경제",
+          "source": "한스경제",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbFNrOXFMSGRaeC1DejY2WUlRY0RKQjdjRUZSRC1TSFEzVzQ4b20wVlVOTkFDQnRpLTAyRGVQQ0R5bWNvMkt6OEo4ZER4alN0MERkUzdLNEZXamdCNVJOb211NlVFQWxTSnZv0gFvQVVfeXFMTU9iSU5PRWhpY2JINkp4eDR4dGpoUjJSMXp2UTFQM1FBRlFBYWpoYWRjZXdPSURPZnVTbVhJMjRsS1RhTTQtUVlyaWtjdzhLM1ZCUmUwQnMxUHZidmpoOGZHY0NwSHVFZ3Z4Z3VSVkxN?oc=5",
+          "published_at": "2026-12-28T15:50+00:00",
           "sentiment": "negative",
           "kind": "news"
         },
@@ -61,15 +79,6 @@
         },
         {
           "category": "미국 시장",
-          "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소 - 연합뉴스",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOS1YaXhaQTRjR2s3X0VhdnVndS13OEVqSW1PSjk4U3U4ME1QR3gzZmVLazA0UTJzeURyQzhiYVUxUldIc25DeVhPV2tmRkVmdWpVb2lHOWR2cm_SAWBBVV95cUxOYUMxUXAyMjBneW8wTko1cmxEbTVYcS1UNjI3SGw5THpLLVNXc1YwOUVNMUFjUXppa3lOZjROa01XcGFXX0lJdHVZeWxuZmJXWWxWNWJZR1BoX2QzcWdmNDg?oc=5",
-          "published_at": "2026-12-28T07:05+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "미국 시장",
           "title": "엔비디아 그래픽카드 RTX 5090, 韓 물량 中 유출 - 전자신문",
           "source": "전자신문",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfOGprS0Y5ZnJGZWxkenp3OF9LbFVyOFpmNGQtaG1MN3RLV0xFakREMGprNDB0WXA5RE5iNWVTcHgwNjE4U3lUT0NCUVctQQ?oc=5",
@@ -79,19 +88,28 @@
         },
         {
           "category": "미국 시장",
-          "title": "엔비디아 독주 흔들…삼성·SK 7세대 HBM 격돌 - 연합뉴스TV",
-          "source": "연합뉴스TV",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GU2RCdUY4MHBqSkJFYmFxRXRUQldOMHpOeUhqaHg3VVR2aEdSX19ZUjZTZHJQblpNVHJiMGdHZE84dzhYOVlsYmo2WXF6U09SLVo2OWRpX3ZScmp2Rm0xaWVuY1REUjQ?oc=5",
-          "published_at": "2026-12-28T05:25+00:00",
+          "title": "싱가포르, 엔비디아 칩 밀수 의혹 메가스피드 기소 - 연합뉴스",
+          "source": "연합뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5HOS1YaXhaQTRjR2s3X0VhdnVndS13OEVqSW1PSjk4U3U4ME1QR3gzZmVLazA0UTJzeURyQzhiYVUxUldIc25DeVhPV2tmRkVmdWpVb2lHOWR2cm_SAWBBVV95cUxOYUMxUXAyMjBneW8wTko1cmxEbTVYcS1UNjI3SGw5THpLLVNXc1YwOUVNMUFjUXppa3lOZjROa01XcGFXX0lJdHVZeWxuZmJXWWxWNWJZR1BoX2QzcWdmNDg?oc=5",
+          "published_at": "2026-12-28T07:05+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
-          "category": "미국 시장",
-          "title": "싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의 - AI타임스",
-          "source": "AI타임스",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YnA0NXd1UjBFbkR3VXdRanN3cmdFUFowTW9sX1dZYmNSeG9ST193cDNhakNVMGpqRlJ5OU5Ib244NDBMOVNHQlc3VVpYNExlLWhndGt4LWxHNW5tZjVUdkRWUVpTeHE3VGc?oc=5",
-          "published_at": "2026-12-28T08:15+00:00",
+          "category": "환율/금리",
+          "title": "미 쿠바 공습에 원·달러 환율 1,340선 돌파 - 연합뉴스TV",
+          "source": "연합뉴스TV",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaOFpqeFVGNEFOeldPYzFlVDNibnZCODI1UGJKRy1IQVo4ZzVXTU4tbDJEdmZwSlZRXzFod3A0YXdCUm9hV0NOaVpjTFBoS2lrb1Nqdk1GeEZXQVdtanU2aUJ4dlI4dVE?oc=5",
+          "published_at": "2026-12-28T11:51+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "환율/금리",
+          "title": "쿠바 공습에 원/달러 환율 1,340원 넘어 - MBC 뉴스",
+          "source": "MBC 뉴스",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MWt5VnhsLXRIWkF3S09jUENyTC11T1NBM2RDUlZtYzNFcUNFR2VwcjZiWlRNRWdUbkRCX2hDcnl2V2ZHdVFuc09NTHVtSWtJQ0FmSmJOMUlPTl9hYm5yUWQzUUdSMDR5bEIzWGlMbEotYTNGVGfSAXZBVV95cUxNOEg4T2F0WWFfY3pNRVZaS2pRcWpWSGx2a0xOWHBwVXdNWlo1MUsxNWRpSjE5UlJBQllheXYwNDZsSW9PR0F2ZkxuNWk0VXVTb0hXcXVoRmp4ZXV3WWhyR2NqLTJtWTdkQzZoeWtDRVZrcW54NFRB?oc=5",
+          "published_at": "2026-12-28T08:17+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -102,15 +120,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nQ3pXMmtnbkJRSFJvbW5HUzA2ajFJYmVBTk5vdXF1NG5CWkdMSktwa1o4NmVzN2t2ckdFNUFibzJNendkVmdFd0FINXFOTC1nWmpaSVFHR1daS2PSAWBBVV95cUxPN3Jtbzdicm4wMnhiTWkyc3FfdGZON2l5RG1TX2NhYl94SkJOQkNkcU42aklDQ3NEMEV6a0ZIRVN1TUlYOUF6NVZQYlVMclJNS2w4X2hRNWx2S3Rfb1Z1LWY?oc=5",
           "published_at": "2026-12-28T07:16+00:00",
           "sentiment": "positive",
-          "kind": "news"
-        },
-        {
-          "category": "환율/금리",
-          "title": "쿠바 공습에 원/달러 환율 1,340원 넘어 - MBC 뉴스",
-          "source": "MBC 뉴스",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MWt5VnhsLXRIWkF3S09jUENyTC11T1NBM2RDUlZtYzNFcUNFR2VwcjZiWlRNRWdUbkRCX2hDcnl2V2ZHdVFuc09NTHVtSWtJQ0FmSmJOMUlPTl9hYm5yUWQzUUdSMDR5bEIzWGlMbEotYTNGVGfSAXZBVV95cUxNOEg4T2F0WWFfY3pNRVZaS2pRcWpWSGx2a0xOWHBwVXdNWlo1MUsxNWRpSjE5UlJBQllheXYwNDZsSW9PR0F2ZkxuNWk0VXVTb0hXcXVoRmp4ZXV3WWhyR2NqLTJtWTdkQzZoeWtDRVZrcW54NFRB?oc=5",
-          "published_at": "2026-12-28T08:17+00:00",
-          "sentiment": "neutral",
           "kind": "news"
         },
         {
@@ -132,11 +141,29 @@
           "kind": "news"
         },
         {
-          "category": "환율/금리",
-          "title": "“쿠바 공습 영향”…원·달러 환율 1340원 돌파 - 매일경제 마켓",
-          "source": "매일경제 마켓",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5xOXY5Y0FUc2VPdFhyWGdEdVpyV0NwSmswTjdqWDNaaUsxSjJNMFhINndPVjdORHgyd0pWZzVwRkhVVlotcXloNlFIVS1KdDllS3c?oc=5",
-          "published_at": "2026-12-28T08:07+00:00",
+          "category": "반도체",
+          "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학] - 주간조선",
+          "source": "주간조선",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzT3dNNDF0WlM2VUZzOE1UZDdRMzczMl9lVFdNUFR6ZUw1XzktZkd0eXNtcGZfOWJ4ZE9LOERhUzJ1cUUzNTZXV2F4dG5FWUNGZHE1T3d5Z2dSWm85a1BRRE4xYUVFdnVsSVVJ?oc=5",
+          "published_at": "2026-12-28T19:00+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "반도체",
+          "title": "삼성전자부터 ASML까지…美 대중 규제에 반도체주 약세 - 글로벌이코노믹",
+          "source": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMVh5NUZTcVJQZ1NNN2hfZGFJOFdpYkstel9GbXFZY1VHSE9STTU2ZTBDU2l6N3ExYkFKNXFCRHlRLU84MmVhdllFaWtnU3ItSDgzOERYdkdJSkx5RHMxRlJ3RXF4aXRmQXBBb2J4TkFjanhqRTdTMWJwNHVPUWtNbHRB?oc=5",
+          "published_at": "2026-12-28T18:00+00:00",
+          "sentiment": "negative",
+          "kind": "news"
+        },
+        {
+          "category": "반도체",
+          "title": "추월은 못 해도 처지진 않는다 … HBM 없이 AI칩 만든 화웨이의 2026년 - 매일경제",
+          "source": "매일경제",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ZzVCRjgtQTNWWXdVTDFQd2lrYUJYVlBqSmdSQ3pXTFlSek9MX2kzdXl2RHVucWZKTV9UWUx4bG9DSEhrYm1fa3NKY0xJdUtUS0E?oc=5",
+          "published_at": "2026-12-28T20:00+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -151,82 +178,91 @@
         },
         {
           "category": "반도체",
-          "title": "불붙는 HBM4E 경쟁…심화된 삼성전자·SK하이닉스 주도권 쟁탈전 [반도체레이다] - 디지털데일리",
-          "source": "디지털데일리",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPb2xOSlVHQmNoUEQzTjlkYk1MOWVtWjRrSTVqdTVkVnM4S0didWZRNWRjZlNOMFJEODBjQm1HWU5zSVQ1SWxnMDJLVTd3cWREakdVQ3VNX3d1ZTdHY3RjRUE1d20?oc=5",
-          "published_at": "2026-12-28T08:16+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "반도체",
-          "title": "트럼프, 'AI 반도체 수출법' 서명 거부…발효는 허용 - BBC",
-          "source": "BBC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ccm1pN0x6czlHT2tMVnV3c3E0UlBnMGZtRzFTdVBMLUhHMFA0MWJraVlXbDduOXA2UHlzeENCSC1vRWhqcjhjVG13dGZOVzY2YTJmOEhBNTJzNEVzVGfSAWNBVV95cUxQUFJYZ0dTVWpSZHFyRzhoRlNHcWVxc2tGSDdzN2k2S3plX3NVTW9RRlZaaWRCTFhaYUNsbHlGQXdPX2hHTUdfc3hHUTF3enh6R2U3Y3BxM0NRMm1hbkhXNTdpcTA?oc=5",
-          "published_at": "2026-12-28T02:30+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "반도체",
-          "title": "\"충남 반도체 장비 기업, 경기 하강기 영향 상대적으로 클수도\" - 연합뉴스",
-          "source": "연합뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ubl9INkRLaVpObFYwRXlpUjZMaUFpeENwU190RHN2dWZ0cy11dmZvalJXT1dkNjZOSGdVQ25XbnNQMHZlLVdFTFlrR0Y0S3lsa2ZhLUo4MnlFYVXSAWBBVV95cUxQRklOZWl0OWlGa090eGZVWUQ5QUlENGU1NDAyNVNMN1VWVWVEajYyU3BhOU5RemYwRHVIbHNrTnhMdWNHSkEwS3BmTEx3bU53cGJBcVFWblVaNXZtV3RxTDY?oc=5",
-          "published_at": "2026-12-28T08:00+00:00",
+          "title": "對中 기술규제에 재편되는 투심…새해 증시 반도체 독주 어떻게 되나 [글로벌 레이더] - 에너지경제신문",
+          "source": "에너지경제신문",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1Yd0t4cTJ4NENoM0JYWE1ERmdjXzMwdk5qLUhyMzJMZGtjeGYzTGMtZWZVdGVEZ0VKTWtYM1Y0X2JIbXJacEFSMXNESHBrWjBNVmNfbzJVa01DaXN6YlpTeVZQYw?oc=5",
+          "published_at": "2026-12-28T20:01+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "자동차/배터리",
-          "title": "로봇이 띄우고 실적이 끌어내린 현대차…2027년 승부처는 - KPI뉴스",
-          "source": "KPI뉴스",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yejN5ZUxCSVN6YWlnMV9PYUlCM3FSLTJxS0NGMWZDTDlycmI3b3JBRkVncWMwTENKUmh4Yy1yRUY0TWFrMTdsSXlKb0dUUFNZSmlZ0gFTQVVfeXFMTTJ6M3llTEJJU3phaWcxX09hSUIzcVItMnFLQ0YxZkNMOXJyYjdvckFGRWdxYzBMQ0pSaHhjLXJFRjRNYWsxN2xJeUpvR1RQU1lKaVk?oc=5",
-          "published_at": "2026-12-28T08:42+00:00",
-          "sentiment": "positive",
-          "kind": "news"
-        },
-        {
-          "category": "자동차/배터리",
-          "title": "[단독]벤츠 배터리 배상 조정 불성립…차주들 1인당 500만~600만원 소송 추진 - 채널A",
-          "source": "채널A",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9aenlRYVFpc0Fuc2twUFZOcFRDLThKVnZoME1aYzlkY1BrdGRJU3VuQXZ6aUdubFJsVjZZMjF0LTFNWS1TeHZnaTR5dEVhZXNPWWdNZWptMUZrOUp4UnfSAWNBVV95cUxNb2NramRNVkVuT085RjRqSklPdVo3OUNTTnh6NllTdTBPRFBLS24zMFEzNkxlT214cmc0cUUzVlhRX09MTW1TRGRfTTVqbjhxeE55QTl1ck5QX2JhWkxSd1MxdG8?oc=5",
-          "published_at": "2026-12-28T08:20+00:00",
+          "title": "[마포나루의 아침] 현대차의 오늘을 보는 어제의 시선 - 글로벌이코노믹",
+          "source": "글로벌이코노믹",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhONWtKSllmd2dveHc2NmZieFJSMk4taXVpWXZtd0o3bmY2TjkwWS1IRlU1RW1iUk5taEN3RmdSMWtXZnp3b3RManl5akFKQXp3bUVqRDVvTlNRNW9wZ3k4WHRPMlpqeEp4NWMyR0dnRFFvRURXZjU5Z1VkR1hfZVpfQk8?oc=5",
+          "published_at": "2026-12-28T20:57+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "자동차/배터리",
-          "title": "[2026 리와인드] 산업⑥ 전기차에서 ESS로…K배터리 성장 공식이 바뀌다 - 스트레이트뉴스",
-          "source": "스트레이트뉴스",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGZGMTB0N0d6OVNkQkZveS1Ba1JmQW5DV3Rha2VWd0N3WGpXTXdSelRuc1lXMDAtVkRJc2JyU05kZVRTMUZsY1Z3bGJpZzVTdjZzcHB5ejJRRWctVGIwX2owVW1WdDB3a3BwUlFNclI0bmPSAXdBVV95cUxNTEY1ampsRnk3QjVQUjFsaWQwM1BnaTdYaXJsb09mMFBfeHQyR0VoWnd3eVNEa3cwSmtSaWoyQS1XNTBmc2NIMlpIU1V4WmJaRDhXWG9ISDBKUUNHZXpOYXRkWmMxb1RMdWtMSl9tRmJrUzdVOUpxdw?oc=5",
-          "published_at": "2026-12-28T08:07+00:00",
+          "title": "현대차 49만원·기아 18만원 목표 주가 유지…내년 주가 움직일 변수는 - 전남일보|진일보",
+          "source": "전남일보|진일보",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0lMMEtZTV8yVDU0dFVJZ3FOVkJ4Y2FxbWt3VGJfTFVCZWRJcmQwNzVpX2haZ3k2LTFCNGV5dWg2elRta3YySEVIa0p3NEFQUWZocGJ5VHFRMWJRU0JFQzJRT2VQLVk5ZF9JWDNIcw?oc=5",
+          "published_at": "2026-12-28T10:45+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "자동차/배터리",
-          "title": "[단독] 자율주행 속도전 나선 현대차 … 美 실리콘밸리에 레벨4 전담 조직 꾸린다 - 뉴데일리 경제",
-          "source": "뉴데일리 경제",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54MGdYMG43T3Y0TlVLQnM5cU9qQUpUblJ0VjZPREg1d09pbGo5MWRpekE4MHJCV2JPbkZ5eUMxdUkwUHVVS0RKZk9aZnJxSlBMMUsxWXQ0SWY5MGRkTThId0FRLXVoakRkS1JhdUFVNHpCMzZ5aENYbW9FUdIBgAFBVV95cUxOMnVyZTFrRXhzOUxrMUc0UmdoUzJEYWRjRElTcGNFNmJlOXIzSFN4TzA3MU1weldwNm9EQ1RoNmVVY0h2OUoxVkp6ZHdaSHBkcWV5allNbDVVRFh2eUM2VEp1Z05PRFdYVVAyUFJHcjdBNkd3bGZldThzWTQzb0lTQQ?oc=5",
-          "published_at": "2026-12-28T07:05+00:00",
+          "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로 - 뉴스핌",
+          "source": "뉴스핌",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBySGZMc2szUmczUm5lR1lsZ2p1N1hvbzVKVUw0Rlc4V0ZiT0xUQkpSbkhmcVl2NjRFV3o0WE53b01GRzh1UUgtZXY1YjZ4SUhVMmxzZV93R3RwVVpl?oc=5",
+          "published_at": "2026-12-28T21:02+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "자동차/배터리",
-          "title": "3년째 美안전평가 최다수상… 현대차그룹의 집요함 빛났다 - 아시아투데이",
-          "source": "아시아투데이",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1MXzdpTTg0alNpcnp5Yk5BVk1mYi1ta3NZNUNXMjBpRktXV2NtNmkzdHVSNXlnTldFYXJVM281Y1FQT20zUFlYdktqc3R3X0JzZWxJdFJKZ3l0ZUZaMC12RWdDZ20xTmFFUkJXTldB?oc=5",
-          "published_at": "2026-12-28T09:06+00:00",
+          "title": "기아, 인도·유럽·중남미서 '질주'…글로벌 판매 4.3% 성장 - 더구루",
+          "source": "더구루",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RWkxpY09wM2kxZ1hNZEgzTnZNU2FnemkyOUI0d1BZS1JHbGNmNGFDcFNfMXFoZG83S2l0V0dXaXNkNVhtRGk3V1g1NndHSWVLcnBqYTIyb0RHMXo3ZU5tUHNncw?oc=5",
+          "published_at": "2026-12-28T15:01+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "자동차/배터리",
+          "title": "2년 기다린 기아 멕시코 태양광…27억 설비 조건부 승인 - 리드경제",
+          "source": "리드경제",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE12LVFlVGh2enZybG1DOUVWUXRyVVlmMEdEV2lna1JXdnc3aG96dUhUbzhrUjJYYXlOQWVSLVdhMUNRQnlhRGszYld4WTFUejc5eGZybkNkRjhmQTJqd19kWExoSjBRcjNnWTRqb3VxQlc?oc=5",
+          "published_at": "2026-12-28T18:12+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
         {
           "category": "바이오",
-          "title": "삼성바이오 노사, 교섭 1년 만에 잠정합의…“모든 쟁의행위 중단” - 팜이데일리",
-          "source": "팜이데일리",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tMk9ua2luYnJsYzVfTTJybS1UUnJJYjNVN2N6ek0zWGxGVDFvc1QwYUxhbDQ2Zkgycloxdzg2a1R6Q1B0SHA2R1RwTGZ4S3RVT3ptY1lsVEJfSm5UUXdZQ2JMdmRzQ3RiOXdFNEtn?oc=5",
-          "published_at": "2026-12-28T09:53+00:00",
+          "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위' - 데일리팜",
+          "source": "데일리팜",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+          "published_at": "2026-12-28T18:45+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "바이오",
+          "title": "삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고 기술수출 모색한다 - MEDI:GATE NEWS",
+          "source": "MEDI:GATE NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yTEVlUDNGVEg1R2twXzM5Tm45ZEpPQURpcDhCejBBNHptcGRubmw1R04tS2tmMjBIbkVBUkNVbmdjelFFLWRmR0xSM1JsNzlUZGtFRlpGVQ?oc=5",
+          "published_at": "2026-12-28T12:58+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "바이오",
+          "title": "빅파마 약 만들던 셀트리온, ‘매출 5조’ 눈앞…운명 바꾼 한 수 - 중앙일보",
+          "source": "중앙일보",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4zbUE0TXhPV3ZtZUZCREJTQS1aUDV3ek00VnNYNDFzdmttZ3NTYTV0Umdfak1DcHBkTG9yd2tOTlVTbllGTGx4Tk9zVjA0Q1JldExNRGNn?oc=5",
+          "published_at": "2026-12-28T20:00+00:00",
+          "sentiment": "neutral",
+          "kind": "news"
+        },
+        {
+          "category": "바이오",
+          "title": "대전 바이오, 올해만 6조4천억 기술수출…15개 벤처로 시작한 11년 - 약업신문",
+          "source": "약업신문",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hdkQwRGtuUGxRMk9hekYyVWtvMERnYWxHZVJ6SWVGWlNkbERzVkJvM2pfd2V6OEdPdzhyRDlXcDVIX2N4c01PT1VLVGtFcS1rZkI3Xy1fNy12RExYRTlZa1B1R3RuOC1Mak5QREJyZjl0WXlqdEE?oc=5",
+          "published_at": "2026-12-28T21:01+00:00",
           "sentiment": "neutral",
           "kind": "news"
         },
@@ -238,48 +274,12 @@
           "published_at": "2026-12-28T09:53+00:00",
           "sentiment": "neutral",
           "kind": "news"
-        },
-        {
-          "category": "바이오",
-          "title": "삼성바이오, 11년 연속 JP모건 콘퍼런스 출격 - 인천일보",
-          "source": "인천일보",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNVdfWFRFUXNpQm5NVm5EYUwxWEpneGpFSXpSRFNCbjd0WWd3ZnFTY1JqanMxVjdUcVAtWWIzNFZLdHJiNkJiUFRZZjNWU0lWclV5bm4xdnNJbWM2ZFZMUkdIRm5RempSS1RuUU4yWWw?oc=5",
-          "published_at": "2026-12-28T10:11+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "바이오",
-          "title": "삼성바이오 노사, 교섭 1년만에 임단협 잠정합의…“모든 쟁의 중단” - 문화일보",
-          "source": "문화일보",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhUGhjamthSXNQcmhwU0xNbV9nWjNtMzU4R0FXdW1vT2JtZkI3al9od3BQNHFtNFlWWEdHREVrVDZ0WE13SFp3SV93ZE9fUXky?oc=5",
-          "published_at": "2026-12-28T10:18+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "바이오",
-          "title": "송도 바이오 생산능력 115만리터 돌파…정부, 소부장 자립 속도 - 전자신문",
-          "source": "전자신문",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1yLXZ5bTlYa1FmRkhFSXhWUkp3M2RLRFRvSU1wT0FNVkdvMGNLVkw2dFFybFZ1aF9qRFMxYWZkOXpaYnEwbGUyUVg5VHBsdw?oc=5",
-          "published_at": "2026-12-28T07:00+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
-        },
-        {
-          "category": "플랫폼",
-          "title": "‘세차장’ 문제 가르치니 ‘주유소 걸어가라’는 모두의 AI... 세금으로 키워야하나 - 조선일보",
-          "source": "조선일보",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczBtWTYwRHRUaHdocFM5eGlhUkRPdGJScUhlN3pKczVyTG9iYUprb2JMd1JIa0JLQVFNNUZKaFRTTVB2US1JbEdwcUkyaGNwVjRJTnVUVUNjUEtja0I2eVprbnRkZmZzcndxcFZ6UG1FS0JFb0UwYVZIWHRtclVwU1NKMA?oc=5",
-          "published_at": "2026-12-28T08:38+00:00",
-          "sentiment": "neutral",
-          "kind": "news"
         }
       ],
       "errors": []
     },
     "youtube": {
-      "generated_at": "2026-12-28T10:39+00:00",
+      "generated_at": "2026-12-28T21:16+00:00",
       "videos": [],
       "errors": [
         {
@@ -297,131 +297,118 @@
       ]
     },
     "us_market": {
-      "generated_at": "2026-12-28T10:39+00:00",
-      "posture": "risk_off",
-      "rule": "미국장/환율/금리 부담이 커서 신규 매수 기준을 높이고 추격매수 금지",
+      "generated_at": "2026-12-28T21:16+00:00",
+      "posture": "caution",
+      "rule": "미국장 부담이 일부 있어 고점 추격보다 확인 매매",
       "risk_hits": [
         "미국 반도체 약세",
-        "한국 ETF 약세",
         "원화 약세"
       ],
       "support_hits": [
-        "S&P500 강세",
-        "Nasdaq 강세"
+        "S&P500 강세"
       ],
       "quotes": [
         {
           "symbol": "SPY",
           "label": "S&P 500 ETF",
-          "price": 740.23,
-          "previous_close": 719.14,
+          "price": 738.64,
+          "previous_close": 727.39,
           "currency": "USD",
           "exchange": "PCX",
-          "change_pct": 2.93
+          "change_pct": 1.55
         },
         {
           "symbol": "QQQ",
           "label": "Nasdaq 100 ETF",
-          "price": 680.84,
-          "previous_close": 667.39,
+          "price": 678.67,
+          "previous_close": 677.9,
           "currency": "USD",
           "exchange": "NGM",
-          "change_pct": 2.02
+          "change_pct": 0.11
         },
         {
           "symbol": "SOXX",
           "label": "Semiconductor ETF",
-          "price": 141.76,
-          "previous_close": 148.78,
+          "price": 142.61,
+          "previous_close": 148.74,
           "currency": "USD",
           "exchange": "NGM",
-          "change_pct": -4.72
+          "change_pct": -4.12
         },
         {
           "symbol": "EWY",
           "label": "Korea ETF",
-          "price": 126.69,
-          "previous_close": 128.78,
+          "price": 124.96,
+          "previous_close": 125.38,
           "currency": "USD",
           "exchange": "PCX",
-          "change_pct": -1.62
+          "change_pct": -0.33
         },
         {
           "symbol": "IWM",
           "label": "Russell 2000 ETF",
-          "price": 268.07,
-          "previous_close": 264.92,
+          "price": 267.21,
+          "previous_close": 266.81,
           "currency": "USD",
           "exchange": "PCX",
-          "change_pct": 1.19
+          "change_pct": 0.15
         },
         {
           "symbol": "^VIX",
           "label": "VIX",
-          "price": 17.09,
+          "price": 15.45,
           "previous_close": 17.35,
           "currency": "USD",
           "exchange": "CXI",
-          "change_pct": -1.5
+          "change_pct": -10.95
         },
         {
           "symbol": "^TNX",
           "label": "US 10Y yield",
-          "price": 5.028,
-          "previous_close": 4.979,
+          "price": 5.036,
+          "previous_close": 5.01,
           "currency": "USD",
           "exchange": "CGI",
-          "change_pct": 0.98
+          "change_pct": 0.52
         },
         {
           "symbol": "KRW=X",
           "label": "USD/KRW",
-          "price": 1339.17,
+          "price": 1338.38,
           "previous_close": 1331.51,
           "currency": "KRW",
           "exchange": "CCY",
-          "change_pct": 0.58
+          "change_pct": 0.52
         },
         {
           "symbol": "CL=F",
           "label": "WTI crude",
-          "price": 81.24,
+          "price": 80.2,
           "previous_close": 84.34,
           "currency": "USD",
           "exchange": "NYM",
-          "change_pct": -3.68
+          "change_pct": -4.91
         }
       ],
       "errors": []
     },
     "market_regime": {
-      "posture": "risk_off",
-      "positive_count": 2,
-      "negative_count": 4,
+      "posture": "caution",
+      "positive_count": 1,
+      "negative_count": 3,
       "risk_hits": [
         {
           "title": "기관·외국인 2.3조원 순매수에도 무너진 5200선…코스피 연말 급락 - https://www.theconnectmoney.com/",
           "source": "https://www.theconnectmoney.com/",
           "kind": "news"
-        },
-        {
-          "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도 - 자본시장뉴스",
-          "source": "자본시장뉴스",
-          "kind": "news"
-        },
-        {
-          "title": "[증시분석] 외국인·기관 2조2천억원 샀는데 코스피 2.05% 급락…왜? - 강릉뉴스",
-          "source": "강릉뉴스",
-          "kind": "news"
         }
       ],
-      "us_posture": "risk_off",
+      "us_posture": "caution",
       "us_risk_hits": [
         "미국 반도체 약세",
-        "한국 ETF 약세",
         "원화 약세"
       ],
-      "rule": "신규 매수는 GATE 통과 종목만 소액 검토"
+      "rule": "미국장 부담이 있어 신규 매수 기준을 높이고 추격매수 금지"
     },
     "scan": {
       "rows": [
@@ -430,8 +417,8 @@
           "label": "Celltrion",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 220500.0,
-          "rsi": 56.79,
+          "close": 219500.0,
+          "rsi": 55.97,
           "buy": true,
           "sell": false,
           "reason": "Active swing momentum with trend and volume support"
@@ -441,8 +428,8 @@
           "label": "Kia",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 108200.0,
-          "rsi": 63.48,
+          "close": 108300.0,
+          "rsi": 63.7,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -452,8 +439,8 @@
           "label": "Kia",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 108200.0,
-          "rsi": 63.48,
+          "close": 108300.0,
+          "rsi": 63.7,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -496,8 +483,8 @@
           "label": "Hanwha Aerospace",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 748000.0,
-          "rsi": 58.62,
+          "close": 750000.0,
+          "rsi": 58.91,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -507,8 +494,8 @@
           "label": "Hanwha Aerospace",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 748000.0,
-          "rsi": 58.62,
+          "close": 750000.0,
+          "rsi": 58.91,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -518,8 +505,8 @@
           "label": "Hanwha Aerospace",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 748000.0,
-          "rsi": 58.62,
+          "close": 750000.0,
+          "rsi": 58.91,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -529,8 +516,8 @@
           "label": "Doosan Enerbility",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 52400.0,
-          "rsi": 53.3,
+          "close": 52600.0,
+          "rsi": 53.71,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -540,8 +527,8 @@
           "label": "Doosan Enerbility",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 52400.0,
-          "rsi": 53.3,
+          "close": 52600.0,
+          "rsi": 53.71,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -551,8 +538,8 @@
           "label": "Celltrion",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 220500.0,
-          "rsi": 56.79,
+          "close": 219500.0,
+          "rsi": 55.97,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -562,8 +549,8 @@
           "label": "Celltrion",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 220500.0,
-          "rsi": 56.79,
+          "close": 219500.0,
+          "rsi": 55.97,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -573,8 +560,8 @@
           "label": "Samsung Biologics",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 1460000.0,
-          "rsi": 58.68,
+          "close": 1462000.0,
+          "rsi": 58.9,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -584,8 +571,8 @@
           "label": "Samsung Biologics",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 1460000.0,
-          "rsi": 58.68,
+          "close": 1462000.0,
+          "rsi": 58.9,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -595,8 +582,8 @@
           "label": "Samsung Biologics",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 1460000.0,
-          "rsi": 58.68,
+          "close": 1462000.0,
+          "rsi": 58.9,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -606,8 +593,8 @@
           "label": "Samsung Biologics",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 1460000.0,
-          "rsi": 58.68,
+          "close": 1462000.0,
+          "rsi": 58.9,
           "buy": false,
           "sell": false,
           "reason": ""
@@ -639,8 +626,8 @@
           "label": "Kia",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 108200.0,
-          "rsi": 63.48,
+          "close": 108300.0,
+          "rsi": 63.7,
           "buy": false,
           "sell": true,
           "reason": "Active swing exit: lost MA5, overheated RSI, or sharp fade"
@@ -650,8 +637,8 @@
           "label": "Kia",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 108200.0,
-          "rsi": 63.48,
+          "close": 108300.0,
+          "rsi": 63.7,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -661,8 +648,8 @@
           "label": "SK hynix",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 1115000.0,
-          "rsi": 41.52,
+          "close": 1119000.0,
+          "rsi": 41.79,
           "buy": false,
           "sell": true,
           "reason": "Active swing exit: lost MA5, overheated RSI, or sharp fade"
@@ -672,8 +659,8 @@
           "label": "SK hynix",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 1115000.0,
-          "rsi": 41.52,
+          "close": 1119000.0,
+          "rsi": 41.79,
           "buy": false,
           "sell": true,
           "reason": "RSI exit or lost MA20"
@@ -683,8 +670,8 @@
           "label": "SK hynix",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 1115000.0,
-          "rsi": 41.52,
+          "close": 1119000.0,
+          "rsi": 41.79,
           "buy": false,
           "sell": true,
           "reason": "MA trend weakened"
@@ -694,8 +681,8 @@
           "label": "SK hynix",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 1115000.0,
-          "rsi": 41.52,
+          "close": 1119000.0,
+          "rsi": 41.79,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -716,8 +703,8 @@
           "label": "Samsung Electronics",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 178600.0,
-          "rsi": 44.65,
+          "close": 179100.0,
+          "rsi": 44.93,
           "buy": false,
           "sell": true,
           "reason": "Active swing exit: lost MA5, overheated RSI, or sharp fade"
@@ -727,8 +714,8 @@
           "label": "Samsung Electronics",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 178600.0,
-          "rsi": 44.65,
+          "close": 179100.0,
+          "rsi": 44.93,
           "buy": false,
           "sell": true,
           "reason": "RSI exit or lost MA20"
@@ -738,8 +725,8 @@
           "label": "Samsung Electronics",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 178600.0,
-          "rsi": 44.65,
+          "close": 179100.0,
+          "rsi": 44.93,
           "buy": false,
           "sell": true,
           "reason": "MA trend weakened"
@@ -749,8 +736,8 @@
           "label": "Samsung Electronics",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 178600.0,
-          "rsi": 44.65,
+          "close": 179100.0,
+          "rsi": 44.93,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -760,8 +747,8 @@
           "label": "Hanwha Aerospace",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 748000.0,
-          "rsi": 58.62,
+          "close": 750000.0,
+          "rsi": 58.91,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -771,8 +758,8 @@
           "label": "Doosan Enerbility",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 52400.0,
-          "rsi": 53.3,
+          "close": 52600.0,
+          "rsi": 53.71,
           "buy": false,
           "sell": true,
           "reason": "Active swing exit: lost MA5, overheated RSI, or sharp fade"
@@ -782,8 +769,8 @@
           "label": "Doosan Enerbility",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 52400.0,
-          "rsi": 53.3,
+          "close": 52600.0,
+          "rsi": 53.71,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -793,8 +780,8 @@
           "label": "NAVER",
           "strategy": "active_swing",
           "date": "2026-12-28",
-          "close": 153800.0,
-          "rsi": 41.68,
+          "close": 154000.0,
+          "rsi": 41.86,
           "buy": false,
           "sell": true,
           "reason": "Active swing exit: lost MA5, overheated RSI, or sharp fade"
@@ -804,8 +791,8 @@
           "label": "NAVER",
           "strategy": "rsi_rebound",
           "date": "2026-12-28",
-          "close": 153800.0,
-          "rsi": 41.68,
+          "close": 154000.0,
+          "rsi": 41.86,
           "buy": false,
           "sell": true,
           "reason": "RSI exit or lost MA20"
@@ -815,8 +802,8 @@
           "label": "NAVER",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 153800.0,
-          "rsi": 41.68,
+          "close": 154000.0,
+          "rsi": 41.86,
           "buy": false,
           "sell": true,
           "reason": "MA trend weakened"
@@ -826,8 +813,8 @@
           "label": "NAVER",
           "strategy": "volume_breakout",
           "date": "2026-12-28",
-          "close": 153800.0,
-          "rsi": 41.68,
+          "close": 154000.0,
+          "rsi": 41.86,
           "buy": false,
           "sell": true,
           "reason": "Breakout failed or volume faded"
@@ -837,8 +824,8 @@
           "label": "Celltrion",
           "strategy": "trend_ma",
           "date": "2026-12-28",
-          "close": 220500.0,
-          "rsi": 56.79,
+          "close": 219500.0,
+          "rsi": 55.97,
           "buy": false,
           "sell": true,
           "reason": "MA trend weakened"
@@ -961,10 +948,10 @@
         {
           "ticker": "005930",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:47+09:00",
+            "now": "2026-12-29T06:16:56+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -975,10 +962,10 @@
         {
           "ticker": "000660",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:48+09:00",
+            "now": "2026-12-29T06:16:57+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -989,10 +976,10 @@
         {
           "ticker": "207940",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:49+09:00",
+            "now": "2026-12-29T06:16:58+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1003,10 +990,10 @@
         {
           "ticker": "035420",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:49+09:00",
+            "now": "2026-12-29T06:16:58+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1017,10 +1004,10 @@
         {
           "ticker": "005380",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:50+09:00",
+            "now": "2026-12-29T06:16:59+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1031,10 +1018,10 @@
         {
           "ticker": "000270",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:51+09:00",
+            "now": "2026-12-29T06:16:59+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1045,10 +1032,10 @@
         {
           "ticker": "068270",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:51+09:00",
+            "now": "2026-12-29T06:17:00+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1059,10 +1046,10 @@
         {
           "ticker": "012450",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:52+09:00",
+            "now": "2026-12-29T06:17:01+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1073,10 +1060,10 @@
         {
           "ticker": "329180",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:53+09:00",
+            "now": "2026-12-29T06:17:01+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1087,10 +1074,10 @@
         {
           "ticker": "034020",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:53+09:00",
+            "now": "2026-12-29T06:17:02+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1101,10 +1088,10 @@
         {
           "ticker": "069500",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:54+09:00",
+            "now": "2026-12-29T06:17:02+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1115,10 +1102,10 @@
         {
           "ticker": "229200",
           "latest_data_date": "2026-12-28",
-          "age_days": 0,
+          "age_days": 1,
           "fresh": true,
           "clock": {
-            "now": "2026-12-28T19:39:55+09:00",
+            "now": "2026-12-29T06:17:03+09:00",
             "is_weekday": true,
             "is_open": false,
             "session": "CLOSED",
@@ -1141,11 +1128,11 @@
         "label": "Celltrion",
         "action": "GATE_CHECK",
         "reason": "기술적 BUY 신호가 있어 매매 게이트 확인 필요",
-        "score": 1,
+        "score": 3,
         "signal_score": 1,
         "source_score": 3,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 0,
         "signals": {
@@ -1157,29 +1144,29 @@
         "youtube_count": 0,
         "top_news": [
           {
-            "category": "바이오",
-            "title": "삼성바이오 노사, 교섭 1년 만에 잠정합의…“모든 쟁의행위 중단” - 팜이데일리",
-            "source": "팜이데일리",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tMk9ua2luYnJsYzVfTTJybS1UUnJJYjNVN2N6ek0zWGxGVDFvc1QwYUxhbDQ2Zkgycloxdzg2a1R6Q1B0SHA2R1RwTGZ4S3RVT3ptY1lsVEJfSm5UUXdZQ2JMdmRzQ3RiOXdFNEtn?oc=5",
-            "published_at": "2026-12-28T09:53+00:00",
+            "category": "국내 시장",
+            "title": "[장중수급포착] 셀트리온, 외국인/기관 동시 순매수… 주가 +5.66% - 뉴스핌",
+            "source": "뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwRlliaXRzRXFRS0FJY2JVY2ZzRU5QMWJOeEMxY1d2WmQ1aWRNVHFBNTlHN3RJSVdMelVoOVBUSXU0eTc4cHEwcDJKdGNTQ3VoQlRzYmRnZE9MckEy?oc=5",
+            "published_at": "2026-12-28T02:30+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "바이오",
-            "title": "삼성바이오 노사, 1년 갈등 끝 임단협 잠정합의 - 히트뉴스",
-            "source": "히트뉴스",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14X1NfR2h2aVhScE5xYjBOV2V2RFJ5SFlMbU16T2hHYTRubG5PM3dWNmFqb1ZhWG13a3dzN2dNWlk2Zm1kZUJKa0VkbWY5c0hoM1dvMGQtUmN5UzN6cXpLWktqNzRiMWY2di1N?oc=5",
-            "published_at": "2026-12-28T09:53+00:00",
+            "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위' - 데일리팜",
+            "source": "데일리팜",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+            "published_at": "2026-12-28T18:45+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "바이오",
-            "title": "삼성바이오, 11년 연속 JP모건 콘퍼런스 출격 - 인천일보",
-            "source": "인천일보",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNVdfWFRFUXNpQm5NVm5EYUwxWEpneGpFSXpSRFNCbjd0WWd3ZnFTY1JqanMxVjdUcVAtWWIzNFZLdHJiNkJiUFRZZjNWU0lWclV5bm4xdnNJbWM2ZFZMUkdIRm5RempSS1RuUU4yWWw?oc=5",
-            "published_at": "2026-12-28T10:11+00:00",
+            "title": "삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고 기술수출 모색한다 - MEDI:GATE NEWS",
+            "source": "MEDI:GATE NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yTEVlUDNGVEg1R2twXzM5Tm45ZEpPQURpcDhCejBBNHptcGRubmw1R04tS2tmMjBIbkVBUkNVbmdjelFFLWRmR0xSM1JsNzlUZGtFRlpGVQ?oc=5",
+            "published_at": "2026-12-28T12:58+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1193,11 +1180,11 @@
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
         "score": -1,
         "signal_score": -3,
-        "source_score": 5,
+        "source_score": 3,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
-        "catalyst_hits": 1,
+        "catalyst_hits": 0,
         "signals": {
           "buy": 0,
           "sell": 1,
@@ -1208,28 +1195,78 @@
         "top_news": [
           {
             "category": "자동차/배터리",
-            "title": "로봇이 띄우고 실적이 끌어내린 현대차…2027년 승부처는 - KPI뉴스",
-            "source": "KPI뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0yejN5ZUxCSVN6YWlnMV9PYUlCM3FSLTJxS0NGMWZDTDlycmI3b3JBRkVncWMwTENKUmh4Yy1yRUY0TWFrMTdsSXlKb0dUUFNZSmlZ0gFTQVVfeXFMTTJ6M3llTEJJU3phaWcxX09hSUIzcVItMnFLQ0YxZkNMOXJyYjdvckFGRWdxYzBMQ0pSaHhjLXJFRjRNYWsxN2xJeUpvR1RQU1lKaVk?oc=5",
-            "published_at": "2026-12-28T08:42+00:00",
-            "sentiment": "positive",
-            "kind": "news"
-          },
-          {
-            "category": "자동차/배터리",
-            "title": "[2026 리와인드] 산업⑥ 전기차에서 ESS로…K배터리 성장 공식이 바뀌다 - 스트레이트뉴스",
-            "source": "스트레이트뉴스",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGZGMTB0N0d6OVNkQkZveS1Ba1JmQW5DV3Rha2VWd0N3WGpXTXdSelRuc1lXMDAtVkRJc2JyU05kZVRTMUZsY1Z3bGJpZzVTdjZzcHB5ejJRRWctVGIwX2owVW1WdDB3a3BwUlFNclI0bmPSAXdBVV95cUxNTEY1ampsRnk3QjVQUjFsaWQwM1BnaTdYaXJsb09mMFBfeHQyR0VoWnd3eVNEa3cwSmtSaWoyQS1XNTBmc2NIMlpIU1V4WmJaRDhXWG9ISDBKUUNHZXpOYXRkWmMxb1RMdWtMSl9tRmJrUzdVOUpxdw?oc=5",
-            "published_at": "2026-12-28T08:07+00:00",
+            "title": "[마포나루의 아침] 현대차의 오늘을 보는 어제의 시선 - 글로벌이코노믹",
+            "source": "글로벌이코노믹",
+            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmhONWtKSllmd2dveHc2NmZieFJSMk4taXVpWXZtd0o3bmY2TjkwWS1IRlU1RW1iUk5taEN3RmdSMWtXZnp3b3RManl5akFKQXp3bUVqRDVvTlNRNW9wZ3k4WHRPMlpqeEp4NWMyR0dnRFFvRURXZjU5Z1VkR1hfZVpfQk8?oc=5",
+            "published_at": "2026-12-28T20:57+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "자동차/배터리",
-            "title": "[단독] 자율주행 속도전 나선 현대차 … 美 실리콘밸리에 레벨4 전담 조직 꾸린다 - 뉴데일리 경제",
-            "source": "뉴데일리 경제",
-            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE54MGdYMG43T3Y0TlVLQnM5cU9qQUpUblJ0VjZPREg1d09pbGo5MWRpekE4MHJCV2JPbkZ5eUMxdUkwUHVVS0RKZk9aZnJxSlBMMUsxWXQ0SWY5MGRkTThId0FRLXVoakRkS1JhdUFVNHpCMzZ5aENYbW9FUdIBgAFBVV95cUxOMnVyZTFrRXhzOUxrMUc0UmdoUzJEYWRjRElTcGNFNmJlOXIzSFN4TzA3MU1weldwNm9EQ1RoNmVVY0h2OUoxVkp6ZHdaSHBkcWV5allNbDVVRFh2eUM2VEp1Z05PRFdYVVAyUFJHcjdBNkd3bGZldThzWTQzb0lTQQ?oc=5",
-            "published_at": "2026-12-28T07:05+00:00",
+            "title": "현대차 49만원·기아 18만원 목표 주가 유지…내년 주가 움직일 변수는 - 전남일보|진일보",
+            "source": "전남일보|진일보",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0lMMEtZTV8yVDU0dFVJZ3FOVkJ4Y2FxbWt3VGJfTFVCZWRJcmQwNzVpX2haZ3k2LTFCNGV5dWg2elRta3YySEVIa0p3NEFQUWZocGJ5VHFRMWJRU0JFQzJRT2VQLVk5ZF9JWDNIcw?oc=5",
+            "published_at": "2026-12-28T10:45+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "자동차/배터리",
+            "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로 - 뉴스핌",
+            "source": "뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBySGZMc2szUmczUm5lR1lsZ2p1N1hvbzVKVUw0Rlc4V0ZiT0xUQkpSbkhmcVl2NjRFV3o0WE53b01GRzh1UUgtZXY1YjZ4SUhVMmxzZV93R3RwVVpl?oc=5",
+            "published_at": "2026-12-28T21:02+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          }
+        ],
+        "top_youtube": []
+      },
+      {
+        "ticker": "000270",
+        "label": "Kia",
+        "action": "SELL_REVIEW",
+        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
+        "score": -4,
+        "signal_score": -6,
+        "source_score": 3,
+        "top_mover_adjustment": 0,
+        "us_market_adjustment": -1,
+        "top_mover_context": null,
+        "catalyst_hits": 0,
+        "signals": {
+          "buy": 0,
+          "sell": 2,
+          "wait": 2
+        },
+        "news_count": 3,
+        "youtube_count": 0,
+        "top_news": [
+          {
+            "category": "자동차/배터리",
+            "title": "현대차 49만원·기아 18만원 목표 주가 유지…내년 주가 움직일 변수는 - 전남일보|진일보",
+            "source": "전남일보|진일보",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BT0lMMEtZTV8yVDU0dFVJZ3FOVkJ4Y2FxbWt3VGJfTFVCZWRJcmQwNzVpX2haZ3k2LTFCNGV5dWg2elRta3YySEVIa0p3NEFQUWZocGJ5VHFRMWJRU0JFQzJRT2VQLVk5ZF9JWDNIcw?oc=5",
+            "published_at": "2026-12-28T10:45+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "자동차/배터리",
+            "title": "[2027 K-자동차, 성장의 해법] ② 현대차그룹, 한국을 미래차 제조 허브로 - 뉴스핌",
+            "source": "뉴스핌",
+            "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBySGZMc2szUmczUm5lR1lsZ2p1N1hvbzVKVUw0Rlc4V0ZiT0xUQkpSbkhmcVl2NjRFV3o0WE53b01GRzh1UUgtZXY1YjZ4SUhVMmxzZV93R3RwVVpl?oc=5",
+            "published_at": "2026-12-28T21:02+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "자동차/배터리",
+            "title": "기아, 인도·유럽·중남미서 '질주'…글로벌 판매 4.3% 성장 - 더구루",
+            "source": "더구루",
+            "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RWkxpY09wM2kxZ1hNZEgzTnZNU2FnemkyOUI0d1BZS1JHbGNmNGFDcFNfMXFoZG83S2l0V0dXaXNkNVhtRGk3V1g1NndHSWVLcnBqYTIyb0RHMXo3ZU5tUHNncw?oc=5",
+            "published_at": "2026-12-28T15:01+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1241,11 +1278,11 @@
         "label": "Hanwha Aerospace",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -6,
+        "score": -4,
         "signal_score": -3,
         "source_score": 0,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 0,
         "signals": {
@@ -1263,11 +1300,11 @@
         "label": "HD Hyundai Heavy Industries",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -7,
+        "score": -5,
         "signal_score": -6,
         "source_score": 2,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 1,
         "signals": {
@@ -1279,93 +1316,11 @@
         "youtube_count": 0,
         "top_news": [
           {
-            "category": "플랫폼",
-            "title": "‘세차장’ 문제 가르치니 ‘주유소 걸어가라’는 모두의 AI... 세금으로 키워야하나 - 조선일보",
-            "source": "조선일보",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczBtWTYwRHRUaHdocFM5eGlhUkRPdGJScUhlN3pKczVyTG9iYUprb2JMd1JIa0JLQVFNNUZKaFRTTVB2US1JbEdwcUkyaGNwVjRJTnVUVUNjUEtja0I2eVprbnRkZmZzcndxcFZ6UG1FS0JFb0UwYVZIWHRtclVwU1NKMA?oc=5",
-            "published_at": "2026-12-28T08:38+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          }
-        ],
-        "top_youtube": []
-      },
-      {
-        "ticker": "035420",
-        "label": "NAVER",
-        "action": "SELL_REVIEW",
-        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -8,
-        "signal_score": -12,
-        "source_score": 6,
-        "top_mover_adjustment": 0,
-        "us_market_adjustment": -2,
-        "top_mover_context": null,
-        "catalyst_hits": 3,
-        "signals": {
-          "buy": 0,
-          "sell": 4,
-          "wait": 0
-        },
-        "news_count": 3,
-        "youtube_count": 0,
-        "top_news": [
-          {
-            "category": "미국 시장",
-            "title": "싱가포르, 메가스피드 첫 형사기소...엔비디아 서버 576대 불법 이전 혐의 - AI타임스",
-            "source": "AI타임스",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11YnA0NXd1UjBFbkR3VXdRanN3cmdFUFowTW9sX1dZYmNSeG9ST193cDNhakNVMGpqRlJ5OU5Ib244NDBMOVNHQlc3VVpYNExlLWhndGt4LWxHNW5tZjVUdkRWUVpTeHE3VGc?oc=5",
-            "published_at": "2026-12-28T08:15+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
             "category": "반도체",
-            "title": "트럼프, 'AI 반도체 수출법' 서명 거부…발효는 허용 - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Ccm1pN0x6czlHT2tMVnV3c3E0UlBnMGZtRzFTdVBMLUhHMFA0MWJraVlXbDduOXA2UHlzeENCSC1vRWhqcjhjVG13dGZOVzY2YTJmOEhBNTJzNEVzVGfSAWNBVV95cUxQUFJYZ0dTVWpSZHFyRzhoRlNHcWVxc2tGSDdzN2k2S3plX3NVTW9RRlZaaWRCTFhaYUNsbHlGQXdPX2hHTUdfc3hHUTF3enh6R2U3Y3BxM0NRMm1hbkhXNTdpcTA?oc=5",
-            "published_at": "2026-12-28T02:30+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
-            "category": "플랫폼",
-            "title": "‘세차장’ 문제 가르치니 ‘주유소 걸어가라’는 모두의 AI... 세금으로 키워야하나 - 조선일보",
-            "source": "조선일보",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOczBtWTYwRHRUaHdocFM5eGlhUkRPdGJScUhlN3pKczVyTG9iYUprb2JMd1JIa0JLQVFNNUZKaFRTTVB2US1JbEdwcUkyaGNwVjRJTnVUVUNjUEtja0I2eVprbnRkZmZzcndxcFZ6UG1FS0JFb0UwYVZIWHRtclVwU1NKMA?oc=5",
-            "published_at": "2026-12-28T08:38+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          }
-        ],
-        "top_youtube": []
-      },
-      {
-        "ticker": "000270",
-        "label": "Kia",
-        "action": "SELL_REVIEW",
-        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -8,
-        "signal_score": -6,
-        "source_score": 1,
-        "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
-        "top_mover_context": null,
-        "catalyst_hits": 0,
-        "signals": {
-          "buy": 0,
-          "sell": 2,
-          "wait": 2
-        },
-        "news_count": 1,
-        "youtube_count": 0,
-        "top_news": [
-          {
-            "category": "자동차/배터리",
-            "title": "[2026 리와인드] 산업⑥ 전기차에서 ESS로…K배터리 성장 공식이 바뀌다 - 스트레이트뉴스",
-            "source": "스트레이트뉴스",
-            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE96UGZGMTB0N0d6OVNkQkZveS1Ba1JmQW5DV3Rha2VWd0N3WGpXTXdSelRuc1lXMDAtVkRJc2JyU05kZVRTMUZsY1Z3bGJpZzVTdjZzcHB5ejJRRWctVGIwX2owVW1WdDB3a3BwUlFNclI0bmPSAXdBVV95cUxNTEY1ampsRnk3QjVQUjFsaWQwM1BnaTdYaXJsb09mMFBfeHQyR0VoWnd3eVNEa3cwSmtSaWoyQS1XNTBmc2NIMlpIU1V4WmJaRDhXWG9ISDBKUUNHZXpOYXRkWmMxb1RMdWtMSl9tRmJrUzdVOUpxdw?oc=5",
-            "published_at": "2026-12-28T08:07+00:00",
+            "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학] - 주간조선",
+            "source": "주간조선",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzT3dNNDF0WlM2VUZzOE1UZDdRMzczMl9lVFdNUFR6ZUw1XzktZkd0eXNtcGZfOWJ4ZE9LOERhUzJ1cUUzNTZXV2F4dG5FWUNGZHE1T3d5Z2dSWm85a1BRRE4xYUVFdnVsSVVJ?oc=5",
+            "published_at": "2026-12-28T19:00+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
@@ -1377,11 +1332,11 @@
         "label": "Doosan Enerbility",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -9,
+        "score": -7,
         "signal_score": -6,
         "source_score": 0,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 0,
         "signals": {
@@ -1395,123 +1350,23 @@
         "top_youtube": []
       },
       {
-        "ticker": "000660",
-        "label": "SK hynix",
-        "action": "SELL_REVIEW",
-        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -12,
-        "signal_score": -12,
-        "source_score": 3,
-        "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
-        "top_mover_context": null,
-        "catalyst_hits": 1,
-        "signals": {
-          "buy": 0,
-          "sell": 4,
-          "wait": 0
-        },
-        "news_count": 3,
-        "youtube_count": 0,
-        "top_news": [
-          {
-            "category": "국내 시장",
-            "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황] - 파이낸셜뉴스",
-            "source": "파이낸셜뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TSFhGYmU5ZnVlRnhXR3FEZGRhNEg0RkRaWnJKQ2VFQzktS1JUeF92ejQ1VmFyQnF4WVJVaFlmTWdKeG1NblVwR1lhd3A2N1lfcXltYkkzOTRUUQ?oc=5",
-            "published_at": "2026-12-28T05:19+00:00",
-            "sentiment": "negative",
-            "kind": "news"
-          },
-          {
-            "category": "미국 시장",
-            "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소 - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
-            "published_at": "2026-12-28T08:33+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
-            "category": "미국 시장",
-            "title": "엔비디아 독주 흔들…삼성·SK 7세대 HBM 격돌 - 연합뉴스TV",
-            "source": "연합뉴스TV",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GU2RCdUY4MHBqSkJFYmFxRXRUQldOMHpOeUhqaHg3VVR2aEdSX19ZUjZTZHJQblpNVHJiMGdHZE84dzhYOVlsYmo2WXF6U09SLVo2OWRpX3ZScmp2Rm0xaWVuY1REUjQ?oc=5",
-            "published_at": "2026-12-28T05:25+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          }
-        ],
-        "top_youtube": []
-      },
-      {
-        "ticker": "005930",
-        "label": "Samsung Electronics",
-        "action": "SELL_REVIEW",
-        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -12,
-        "signal_score": -12,
-        "source_score": 3,
-        "top_mover_adjustment": 0,
-        "us_market_adjustment": -3,
-        "top_mover_context": null,
-        "catalyst_hits": 1,
-        "signals": {
-          "buy": 0,
-          "sell": 4,
-          "wait": 0
-        },
-        "news_count": 3,
-        "youtube_count": 0,
-        "top_news": [
-          {
-            "category": "국내 시장",
-            "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황] - 파이낸셜뉴스",
-            "source": "파이낸셜뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TSFhGYmU5ZnVlRnhXR3FEZGRhNEg0RkRaWnJKQ2VFQzktS1JUeF92ejQ1VmFyQnF4WVJVaFlmTWdKeG1NblVwR1lhd3A2N1lfcXltYkkzOTRUUQ?oc=5",
-            "published_at": "2026-12-28T05:19+00:00",
-            "sentiment": "negative",
-            "kind": "news"
-          },
-          {
-            "category": "미국 시장",
-            "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소 - BBC",
-            "source": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
-            "published_at": "2026-12-28T08:33+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          },
-          {
-            "category": "미국 시장",
-            "title": "엔비디아 독주 흔들…삼성·SK 7세대 HBM 격돌 - 연합뉴스TV",
-            "source": "연합뉴스TV",
-            "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1GU2RCdUY4MHBqSkJFYmFxRXRUQldOMHpOeUhqaHg3VVR2aEdSX19ZUjZTZHJQblpNVHJiMGdHZE84dzhYOVlsYmo2WXF6U09SLVo2OWRpX3ZScmp2Rm0xaWVuY1REUjQ?oc=5",
-            "published_at": "2026-12-28T05:25+00:00",
-            "sentiment": "neutral",
-            "kind": "news"
-          }
-        ],
-        "top_youtube": []
-      },
-      {
         "ticker": "069500",
         "label": "KODEX 200",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -14,
+        "score": -10,
         "signal_score": -12,
-        "source_score": 0,
+        "source_score": 2,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -2,
+        "us_market_adjustment": 0,
         "top_mover_context": null,
-        "catalyst_hits": 0,
+        "catalyst_hits": 1,
         "signals": {
           "buy": 0,
           "sell": 4,
           "wait": 0
         },
-        "news_count": 3,
+        "news_count": 2,
         "youtube_count": 0,
         "top_news": [
           {
@@ -1524,21 +1379,144 @@
             "kind": "news"
           },
           {
-            "category": "국내 시장",
-            "title": "[마감시황] 코스피 배당 막차에도 급락…개인 2조대 순매도 - 자본시장뉴스",
-            "source": "자본시장뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pQnhKbHAtZVF6ZGo4eGh0cmxuWWNGdkl2SEVVWjJuT1JlTjJFLVpBblZ1TGN3cUhRSDFkNGcyRlc2Wkoxcmk4OXdYVXNQVVR4WnNLVEJqT3llbnJBc2UwckJkbzAtelpX?oc=5",
-            "published_at": "2026-12-28T08:00+00:00",
+            "category": "환율/금리",
+            "title": "코스피, 2.05% 내려 5,139로 마감…원·달러 환율 1.7원 올라 1,335.8원 - KBS 뉴스",
+            "source": "KBS 뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5LcGpDWE82aV84ZjA2bWtYR1pLejIyQ05DNDVKa3lVeHlKS080LUJrOE00LWdLVmRJOTBJSmJackZ6RDR5TWJQa2UwNVpLMkRiazF2YmNQOVZMR0hhMlRLT0lPWDVMQQ?oc=5",
+            "published_at": "2026-12-28T07:40+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          }
+        ],
+        "top_youtube": []
+      },
+      {
+        "ticker": "000660",
+        "label": "SK hynix",
+        "action": "SELL_REVIEW",
+        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
+        "score": -11,
+        "signal_score": -12,
+        "source_score": 3,
+        "top_mover_adjustment": 0,
+        "us_market_adjustment": -2,
+        "top_mover_context": null,
+        "catalyst_hits": 1,
+        "signals": {
+          "buy": 0,
+          "sell": 4,
+          "wait": 0
+        },
+        "news_count": 3,
+        "youtube_count": 0,
+        "top_news": [
+          {
+            "category": "미국 시장",
+            "title": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 - 한스경제",
+            "source": "한스경제",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbFNrOXFMSGRaeC1DejY2WUlRY0RKQjdjRUZSRC1TSFEzVzQ4b20wVlVOTkFDQnRpLTAyRGVQQ0R5bWNvMkt6OEo4ZER4alN0MERkUzdLNEZXamdCNVJOb211NlVFQWxTSnZv0gFvQVVfeXFMTU9iSU5PRWhpY2JINkp4eDR4dGpoUjJSMXp2UTFQM1FBRlFBYWpoYWRjZXdPSURPZnVTbVhJMjRsS1RhTTQtUVlyaWtjdzhLM1ZCUmUwQnMxUHZidmpoOGZHY0NwSHVFZ3Z4Z3VSVkxN?oc=5",
+            "published_at": "2026-12-28T15:50+00:00",
             "sentiment": "negative",
             "kind": "news"
           },
           {
-            "category": "국내 시장",
-            "title": "코스피, 반도체 투심 위축에 1.7% 하락…기관 1조원대 순매수[fn오후시황] - 파이낸셜뉴스",
-            "source": "파이낸셜뉴스",
-            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TSFhGYmU5ZnVlRnhXR3FEZGRhNEg0RkRaWnJKQ2VFQzktS1JUeF92ejQ1VmFyQnF4WVJVaFlmTWdKeG1NblVwR1lhd3A2N1lfcXltYkkzOTRUUQ?oc=5",
-            "published_at": "2026-12-28T05:19+00:00",
+            "category": "미국 시장",
+            "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소 - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
+            "published_at": "2026-12-28T08:33+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "반도체",
+            "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학] - 주간조선",
+            "source": "주간조선",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzT3dNNDF0WlM2VUZzOE1UZDdRMzczMl9lVFdNUFR6ZUw1XzktZkd0eXNtcGZfOWJ4ZE9LOERhUzJ1cUUzNTZXV2F4dG5FWUNGZHE1T3d5Z2dSWm85a1BRRE4xYUVFdnVsSVVJ?oc=5",
+            "published_at": "2026-12-28T19:00+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          }
+        ],
+        "top_youtube": []
+      },
+      {
+        "ticker": "005930",
+        "label": "Samsung Electronics",
+        "action": "SELL_REVIEW",
+        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
+        "score": -11,
+        "signal_score": -12,
+        "source_score": 3,
+        "top_mover_adjustment": 0,
+        "us_market_adjustment": -2,
+        "top_mover_context": null,
+        "catalyst_hits": 1,
+        "signals": {
+          "buy": 0,
+          "sell": 4,
+          "wait": 0
+        },
+        "news_count": 3,
+        "youtube_count": 0,
+        "top_news": [
+          {
+            "category": "미국 시장",
+            "title": "미국증시, 쿠바 공습·대중 반도체발 하락 출발 - 한스경제",
+            "source": "한스경제",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KbFNrOXFMSGRaeC1DejY2WUlRY0RKQjdjRUZSRC1TSFEzVzQ4b20wVlVOTkFDQnRpLTAyRGVQQ0R5bWNvMkt6OEo4ZER4alN0MERkUzdLNEZXamdCNVJOb211NlVFQWxTSnZv0gFvQVVfeXFMTU9iSU5PRWhpY2JINkp4eDR4dGpoUjJSMXp2UTFQM1FBRlFBYWpoYWRjZXdPSURPZnVTbVhJMjRsS1RhTTQtUVlyaWtjdzhLM1ZCUmUwQnMxUHZidmpoOGZHY0NwSHVFZ3Z4Z3VSVkxN?oc=5",
+            "published_at": "2026-12-28T15:50+00:00",
             "sentiment": "negative",
+            "kind": "news"
+          },
+          {
+            "category": "미국 시장",
+            "title": "싱가포르, '엔비디아 반도체 밀수 의혹' 관련 메가스피드 최초 기소 - BBC",
+            "source": "BBC",
+            "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE13bFE5S18tbEpGajJ0Q0MySFhQYXhlLV84YlJNNTNQVloyY0ZsTUMxY1JSY0lKUWNfaUFhUC1hVDhnM3dGSW5XQnRYVlZFYkhfemVJNkxrbS1zeFhuUFHSAWNBVV95cUxOX1dPQ1lqN0FEM2ZERkNLVmt4V0hSOGVKV3V1U0NSQkpFU2dYenBLcFYybFlMRFZqZGJURVBkTU15cnFsNXBTZHNlX2VpWEdkeGx4b3lTLUZpeGJJaTdNQXllN0E?oc=5",
+            "published_at": "2026-12-28T08:33+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          },
+          {
+            "category": "반도체",
+            "title": "반도체 성공의 열쇠는 핵심광물 [자원의 지경학] - 주간조선",
+            "source": "주간조선",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAzT3dNNDF0WlM2VUZzOE1UZDdRMzczMl9lVFdNUFR6ZUw1XzktZkd0eXNtcGZfOWJ4ZE9LOERhUzJ1cUUzNTZXV2F4dG5FWUNGZHE1T3d5Z2dSWm85a1BRRE4xYUVFdnVsSVVJ?oc=5",
+            "published_at": "2026-12-28T19:00+00:00",
+            "sentiment": "neutral",
+            "kind": "news"
+          }
+        ],
+        "top_youtube": []
+      },
+      {
+        "ticker": "035420",
+        "label": "NAVER",
+        "action": "SELL_REVIEW",
+        "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
+        "score": -11,
+        "signal_score": -12,
+        "source_score": 2,
+        "top_mover_adjustment": 0,
+        "us_market_adjustment": -1,
+        "top_mover_context": null,
+        "catalyst_hits": 1,
+        "signals": {
+          "buy": 0,
+          "sell": 4,
+          "wait": 0
+        },
+        "news_count": 1,
+        "youtube_count": 0,
+        "top_news": [
+          {
+            "category": "반도체",
+            "title": "추월은 못 해도 처지진 않는다 … HBM 없이 AI칩 만든 화웨이의 2026년 - 매일경제",
+            "source": "매일경제",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE54ZzVCRjgtQTNWWXdVTDFQd2lrYUJYVlBqSmdSQ3pXTFlSek9MX2kzdXl2RHVucWZKTV9UWUx4bG9DSEhrYm1fa3NKY0xJdUtUS0E?oc=5",
+            "published_at": "2026-12-28T20:00+00:00",
+            "sentiment": "neutral",
             "kind": "news"
           }
         ],
@@ -1549,11 +1527,11 @@
         "label": "KODEX KOSDAQ150",
         "action": "SELL_REVIEW",
         "reason": "SELL/AVOID 신호가 있어 보유 종목이면 축소 검토",
-        "score": -14,
+        "score": -13,
         "signal_score": -12,
         "source_score": 0,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -2,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 0,
         "signals": {
@@ -1571,11 +1549,11 @@
         "label": "Samsung Biologics",
         "action": "CATALYST_WATCH",
         "reason": "촉매/뉴스는 있지만 최신 BUY 신호는 아직 없음",
-        "score": 1,
+        "score": 2,
         "signal_score": 0,
         "source_score": 3,
         "top_mover_adjustment": 0,
-        "us_market_adjustment": -2,
+        "us_market_adjustment": -1,
         "top_mover_context": null,
         "catalyst_hits": 0,
         "signals": {
@@ -1588,28 +1566,28 @@
         "top_news": [
           {
             "category": "바이오",
-            "title": "삼성바이오 노사, 교섭 1년 만에 잠정합의…“모든 쟁의행위 중단” - 팜이데일리",
-            "source": "팜이데일리",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tMk9ua2luYnJsYzVfTTJybS1UUnJJYjNVN2N6ek0zWGxGVDFvc1QwYUxhbDQ2Zkgycloxdzg2a1R6Q1B0SHA2R1RwTGZ4S3RVT3ptY1lsVEJfSm5UUXdZQ2JMdmRzQ3RiOXdFNEtn?oc=5",
-            "published_at": "2026-12-28T09:53+00:00",
+            "title": "합병한 셀트리온·분할한 삼바…뒤바뀌는 제약바이오 '매출 1위' - 데일리팜",
+            "source": "데일리팜",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FVUNZWFpFY0wtZ2lEenh6U0hnbkVHQTBmc2RnR3JjNGZ6WVNEbC02c1JGYTB1UEJOb2hhWGxkak1WVFI1RFlBUk5faUUwUDNXOURzekRn?oc=5",
+            "published_at": "2026-12-28T18:45+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "바이오",
-            "title": "삼성바이오 노사, 1년 갈등 끝 임단협 잠정합의 - 히트뉴스",
-            "source": "히트뉴스",
-            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE14X1NfR2h2aVhScE5xYjBOV2V2RFJ5SFlMbU16T2hHYTRubG5PM3dWNmFqb1ZhWG13a3dzN2dNWlk2Zm1kZUJKa0VkbWY5c0hoM1dvMGQtUmN5UzN6cXpLWktqNzRiMWY2di1N?oc=5",
-            "published_at": "2026-12-28T09:53+00:00",
+            "title": "삼성바이오로직스·셀트리온 등 JPMHC 출격…글로벌 사업 전략 공개하고 기술수출 모색한다 - MEDI:GATE NEWS",
+            "source": "MEDI:GATE NEWS",
+            "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yTEVlUDNGVEg1R2twXzM5Tm45ZEpPQURpcDhCejBBNHptcGRubmw1R04tS2tmMjBIbkVBUkNVbmdjelFFLWRmR0xSM1JsNzlUZGtFRlpGVQ?oc=5",
+            "published_at": "2026-12-28T12:58+00:00",
             "sentiment": "neutral",
             "kind": "news"
           },
           {
             "category": "바이오",
-            "title": "삼성바이오, 11년 연속 JP모건 콘퍼런스 출격 - 인천일보",
-            "source": "인천일보",
-            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GNVdfWFRFUXNpQm5NVm5EYUwxWEpneGpFSXpSRFNCbjd0WWd3ZnFTY1JqanMxVjdUcVAtWWIzNFZLdHJiNkJiUFRZZjNWU0lWclV5bm4xdnNJbWM2ZFZMUkdIRm5RempSS1RuUU4yWWw?oc=5",
-            "published_at": "2026-12-28T10:11+00:00",
+            "title": "대전 바이오, 올해만 6조4천억 기술수출…15개 벤처로 시작한 11년 - 약업신문",
+            "source": "약업신문",
+            "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5hdkQwRGtuUGxRMk9hekYyVWtvMERnYWxHZVJ6SWVGWlNkbERzVkJvM2pfd2V6OEdPdzhyRDlXcDVIX2N4c01PT1VLVGtFcS1rZkI3Xy1fNy12RExYRTlZa1B1R3RuOC1Mak5QREJyZjl0WXlqdEE?oc=5",
+            "published_at": "2026-12-28T21:01+00:00",
             "sentiment": "neutral",
             "kind": "news"
           }
